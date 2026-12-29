@@ -40,5 +40,5 @@ Cách chấm: [CHAM_DIEM.md](CHAM_DIEM.md) · *Marking scheme: [CHAM_DIEM.md](CH
 
 ## Liên quan · Related
 
-- [Bản đồ 3D hệ thống AGV / 3D map of the AGV system](https://hdkhoaxxi.github.io/agv-apriltag-robot/)
+- [Bản đồ tàu điện của hệ thống AGV / Metro map of the AGV system](https://hdkhoaxxi.github.io/agv-apriltag-robot/)
 - [Mã nguồn robot / Robot source code](https://github.com/HdkhoaXXI/agv-apriltag-robot)
