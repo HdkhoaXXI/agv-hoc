@@ -13,6 +13,9 @@ Bấm nút là làm được ngay trên điện thoại hoặc máy tính, khôn
 | Ôn / Review | Thẻ ôn, hỏi đáp báo cáo, lưu đồ | Flashcards, report Q&A, flowcharts |
 | Kiểm / Test | Trắc nghiệm và tự luận | Multiple-choice and written questions |
 
+Câu nào cũng ghi **học ở đâu**: bài mấy, mục nào và trang nào của báo cáo.
+*Every question tells you **where to learn it**: the lesson, and the report section and page.*
+
 ## Nộp bài · Submit
 
 1. Vào **Kiểm**, làm bài, bấm **Nộp bài**. · *Open **Kiểm**, answer, tap **Nộp bài**.*
