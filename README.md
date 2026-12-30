@@ -9,7 +9,7 @@ Bấm nút là làm được ngay trên điện thoại hoặc máy tính, khôn
 
 | Phần / Section | Nội dung | What you do |
 |---|---|---|
-| Học / Learn | 14 bài về cả hệ thống xe | 14 lessons covering the whole robot |
+| Học / Learn | 12 bài về hệ thống xe, 2 bài lý thuyết thêm (Kalman, LQR) | 12 lessons on the robot, 2 extra theory lessons (Kalman, LQR) |
 | Ôn / Review | Thẻ ôn, hỏi đáp báo cáo, lưu đồ | Flashcards, report Q&A, flowcharts |
 | Kiểm / Test | Trắc nghiệm và tự luận | Multiple-choice and written questions |
 
