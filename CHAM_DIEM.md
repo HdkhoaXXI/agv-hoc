@@ -12,6 +12,12 @@ Barem luyện tập, không phải barem chính thức của trường.
 
 Câu không cần toán thì chia 2 điểm đó cho nguyên lý (1) và khái niệm (1). Câu bỏ trống được 0 điểm.
 
+## Trang tự chấm tự luận
+
+- Mở trang trong Claude: Claude chấm ngay theo bảng trên, file nộp có sẵn `# 🟢`, không phải chấm lại.
+- Mở trang GitHub: máy chỉ so từ khóa và con số nên ghi «Điểm tạm». File nộp là `# 🔴 CHƯA CHẤM`, chấm theo quy trình dưới, bỏ qua điểm tạm.
+- Bài chỉ có trắc nghiệm: file nộp có sẵn điểm.
+
 ## Quy trình
 
 1. Lấy các file trong `bai-lam/` có dòng đầu `# 🔴 CHƯA CHẤM`.
