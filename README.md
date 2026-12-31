@@ -11,7 +11,7 @@ Bấm nút là làm được ngay trên điện thoại hoặc máy tính, khôn
 |---|---|---|
 | Học / Learn | 12 bài về hệ thống xe, 2 bài lý thuyết thêm (Kalman, LQR) | 12 lessons on the robot, 2 extra theory lessons (Kalman, LQR) |
 | Ôn / Review | Thẻ ôn, hỏi đáp báo cáo, lưu đồ | Flashcards, report Q&A, flowcharts |
-| Kiểm / Test | Trắc nghiệm và tự luận | Multiple-choice and written questions |
+| Kiểm / Test | Trắc nghiệm và tự luận; chế độ Hội đồng: 5 câu, mỗi câu 90 giây | Multiple-choice and written questions; mock defense: 5 questions, 90 seconds each |
 
 Câu nào cũng ghi **học ở đâu**: bài mấy, mục nào và trang nào của báo cáo.
 *Every question tells you **where to learn it**: the lesson, and the report section and page.*
