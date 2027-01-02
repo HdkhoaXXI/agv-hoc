@@ -16,13 +16,13 @@ Bấm nút là làm được ngay trên điện thoại hoặc máy tính, khôn
 Câu nào cũng ghi **học ở đâu**: bài mấy, mục nào và trang nào của báo cáo.
 *Every question tells you **where to learn it**: the lesson, and the report section and page.*
 
-## Nộp bài · Submit
+## Chọn người, đồng bộ, chấm chéo · Profile, sync, cross-marking
 
-1. Vào **Kiểm**, làm bài, bấm **Nộp bài**. · *Open **Kiểm**, answer, tap **Nộp bài**.*
-2. Bấm **Nộp vào GitHub**. · *Tap **Nộp vào GitHub**.*
-3. Ở trang GitHub vừa mở, bấm **Commit changes**. · *On the GitHub page, tap **Commit changes**.*
+1. Vào trang thì chọn tên và xác nhận một lần. · *Pick your name once when the page opens.*
+2. Máy đã nối với Pi của nhóm (mạng riêng): tiến độ tự đồng bộ theo tên, nộp bài xong thì ba mô hình Claude chấm riêng từng câu tự luận rồi lấy điểm giữa. · *On devices linked to the team's Pi (private network), progress syncs by name, and three Claude models mark each written answer independently; the median counts.*
+3. Máy chưa nối Pi vẫn học được: điểm tự luận là điểm tạm, và có thể bấm **Nộp vào GitHub** để được chấm sau. · *Without the Pi, written answers get a provisional score; tap **Nộp vào GitHub** to submit for marking.*
 
-Nộp bài cần tài khoản có quyền ghi vào kho này. · *Submitting needs write access to this repository.*
+Tiến độ nằm ở nhánh [`tien-do`](https://github.com/HdkhoaXXI/agv-hoc/tree/tien-do), ai cũng xem được. · *Progress is stored on the public `tien-do` branch.*
 
 ## Bài làm · Submissions
 
