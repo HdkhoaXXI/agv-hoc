@@ -13,8 +13,11 @@ Bấm nút là làm được ngay trên điện thoại hoặc máy tính, khôn
 | Ôn / Review | Thẻ ôn, hỏi đáp báo cáo, lưu đồ | Flashcards, report Q&A, flowcharts |
 | Kiểm / Test | Trắc nghiệm và tự luận; chế độ Hội đồng: 5 câu, mỗi câu 90 giây | Multiple-choice and written questions; mock defense: 5 questions, 90 seconds each |
 
-Câu nào cũng ghi **học ở đâu**: bài mấy, mục nào và trang nào của báo cáo.
-*Every question tells you **where to learn it**: the lesson, and the report section and page.*
+Câu nào cũng có **căn cứ**: đoạn trích hoặc công thức trong báo cáo, bấm số trang là mở đúng chỗ đó. Báo cáo không có thì ghi rõ "Ngoài báo cáo" kèm công thức.
+*Every question shows its **evidence**: a quote or formula from the report; tap the page number to jump to it. Anything not in the report is labelled as such, with the formula.*
+
+Sửa câu hỏi: ghi căn cứ vào `kiem/can_cu.txt`, chạy `python kiem/dung.py bao_cao.pdf` rồi `node kiem/kiem.js`. Còn lỗi thì không đẩy.
+*Editing questions: add evidence to `kiem/can_cu.txt`, run the two commands above, and push only when they report no errors.*
 
 ## Chọn người, đồng bộ, chấm chéo · Profile, sync, cross-marking
 

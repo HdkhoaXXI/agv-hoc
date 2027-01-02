@@ -1,0 +1,1080 @@
+# công thức: trang, chữ viết lại
+=F2.2 9 xn = Xc / Zc, yn = Yc / Zc
+=F2.3 10 [u; v; 1] ~ K · [Xc; Yc; Zc], K = [fx 0 cx; 0 fy cy; 0 0 1]
+=F2.5 10 xd = xn(1 + k1·r² + k2·r⁴ + k3·r⁶) + 2·p1·xn·yn + p2(r² + 2xn²); yd tương tự
+=F2.7 11 λ·[u; v; 1] = K·[r1 r2 t]·[X; Y; 1] = H·[X; Y; 1]
+=F2.8 11 eRMS = √( Σ‖c − ĉ‖² / (N·M) )
+=F2.10 11 T(A←C) = T(A←B) · T(B←C)
+=F2.11 11 T⁻¹ = [Rᵀ, −Rᵀ·t; 0, 1]
+=F2.15 13 Z ≈ fx · L / Δu
+=F2.16 14 v = [h13; h23], J = [h11 − h31·h13, h12 − h32·h13; h21 − h31·h23, h22 − h32·h23]
+=F2.18 14 Rct = Rv · [R̃, ±c; ±bᵀ, a], dấu ± cho hai nghiệm
+=F2.19 14 p0 = Σ(wk·pk) / Σwk, với wk = cos αk / dk²
+=F2.20 14 (x; y; θ) làm nhỏ nhất ΣΣ ‖uki − π(x, y, θ; Pki)‖²
+=F3.1 17 q = [x y θ]ᵀ, θ trong (−π; π]
+=F3.2 18 v = (vR + vL) / 2
+=F3.3 18 ω = (vR − vL) / B
+=F3.4 18 vL = v − B·ω/2, vR = v + B·ω/2
+=F3.5 18 ΔsL = kL · ΔNL, ΔsR = kR · ΔNR
+=F3.9 19 Δθ = w·Δθgyro + (1 − w)·Δθenc, với w = 1,0
+=F3.10 19 x(k+1) = x(k) + Δs·cos(θk + Δθ/2)
+=F3.11 19 y(k+1) = y(k) + Δs·sin(θk + Δθ/2)
+=F3.13 20 n = 60·v / C
+=F3.14 20 Mb = (f·m·g + m·a) · re / 2
+=F3.15 21 KM = Mhs / Mb, Kn = n'hs / nmax
+=F3.16 22 C = Nv · k, Δs = k
+=F3.17 23 ωz = kg · (Nraw/S − b − bm)
+=F3.18 24 dat = dd − vmax · ntv · TToF
+=F3.19 24 I = Vsh / Rsh
+=F3.20 25 Upin = ns·Ucell, Cpin = np·Ccell, Epin = Upin·Cpin
+=F3.21 25 t = Cpin / Itb
+=F3.22 26 Udc = D · (Us − ΔUH)
+=F3.23 27 Ikl = UDD / Rkl = 3,3 / 10 000 = 0,33 mA
+=F3.24 33 UADC = U1S,max · R31 / (R30 + R31)
+=F3.25 34 τ = R44 · C41
+=F3.26 37 δ = (N10 − 10·CPR) / (10·CPR) · 100 %
+=F3.27 38 k mới = k tạm · S / Se
+=F4.1 43 M_T_B = M_T_T · (C_T_T)⁻¹ · (B_T_C)⁻¹
+=F4.2 44 x ← x + Kp(xP − x), y ← y + Kp(yP − y), θ ← θ + Kθ·ΔθP; Kp = 0,5, Kθ = 0,2
+=F4.3 44 dk = √((xk − x)² + (yk − y)²) ≤ 1 000 mm
+=F4.4 44 Δθk = wrap[atan2(yk − y; xk − x) − θ − ψc]
+=F4.5 46 i = ⌊(x + 1 510)/250⌋, j = ⌊(y + 1 000)/250⌋, xc = 250i − 1 385, yc = 250j − 875
+=F4.6 46 W(n) = W(c) + 1
+=F4.7 48 ω = clip(KH·e, −ωgh, ωgh), ωgh = min(ωmax; 0,3·2v/B)
+=F4.8 49 vL = v − ω·B/2, vR = v + ω·B/2
+=F4.9 49 u[k] = Kp·e[k] + Ki·Σe·Δt − Kd·(y[k] − y[k−1])/Δt; Kp = 0,5, Ki = 0,8, Kd = 0
+=F4.10 49 σ = (nmax − nxl)/nxl · 100 %; exl = (nxl − nđặt)/nđặt · 100 %
+=F4.11 51 v = max(vmin, min(vtr + a·Δt, vtt, √(2·d·s)))
+=F4.12 51 sph = v² / (2d)
+=F4.13 52 CS = b1 ⊕ b2 ⊕ … ⊕ bn
+=F4.14 53 Dd = D0 + vđ · n · TToF = 170 + vđ · 3 · 0,05 (mm)
+=F4.15 54 Tpha = min(max(1,5·L/v + 10, 30), 120) (giây)
+=F5.1 62 e tb = Σei / n, eRMS = √(Σei² / n)
+=F5.2 65 ei = √((x̂i − xi)² + (ŷi − yi)²)
+=F5.3 65 eRMS = √(Σei² / N)
+=F5.4 66 e = √((805 − 865)² + (923 − 875)²) ≈ 77 mm
+# hình chỉ có trong ảnh: trang, chú thích
+=H2.2 12 Hình 2.2 Cấu trúc hình học
+=H3.10 28 Hình 3.10 Sơ đồ khối kiến trúc
+=H3.15 32 Hình 3.15 Mặt bằng và vị trí thẻ
+=H3.17 34 Hình 3.17 Sơ đồ nguyên lý bo ESP32
+=H4.1 39 Hình 4.1 Lưu đồ vận hành
+=H4.2 40 Hình 4.2 Chu kỳ và tần số
+=H4.3 40 Hình 4.3 Lưu đồ chương trình chính
+=H4.3a 77 Hình 4.3a Giai đoạn 1
+=H4.3b 78 Hình 4.3b Giai đoạn 2
+=H4.3c 79 Hình 4.3c Giai đoạn 3
+=H4.3d 80 Hình 4.3d Giai đoạn 4
+=H4.3e1 81 Hình 4.3e Lưu đồ điều hướng
+=H4.3e2 82 Hình 4.3e Lưu đồ điều hướng
+=H4.3f 83 Hình 4.3f Lưu đồ cộng dồn
+=H4.3g 84 Hình 4.3g Lưu đồ chờ POSE
+=H4.3h 85 Hình 4.3h Lưu đồ xử lý sau
+=H4.4 41 Hình 4.4 Lưu đồ chính
+=H4.5 41 Hình 4.5 Lưu đồ chính
+=H4.4a 86 Hình 4.4a Giai đoạn 1
+=H4.4b 87 Hình 4.4b Giai đoạn 2
+=H4.4c 88 Hình 4.4c Giai đoạn 3
+=H4.5a 89 Hình 4.5a Giai đoạn 1
+=H4.5b 90 Hình 4.5b Giai đoạn 2
+=H4.5c 90 Hình 4.5c Giai đoạn 3
+=H4.6 45 Hình 4.6 Lưu đồ cổng
+=H4.6a 91 Hình 4.6a Lưu đồ xử lý
+=H4.8 48 Hình 4.8 Lưu đồ bám đường
+=H4.8a 92 Hình 4.8a Lưu đồ xử lý
+=H4.8b 93 Hình 4.8b Lưu đồ xử lý
+=H4.8c 93 Hình 4.8c Lưu đồ xử lý
+=H4.8d 94 Hình 4.8d Lưu đồ xử lý
+=H4.8e 94 Hình 4.8e Lưu đồ xử lý
+=HB.1 99 Hình B.1 Mạch in bo ESP32
+# đoạn dùng nhiều lần
+@haibaitoan 2~Đề tài phải giải hai bài toán
+@vattu 2~Tự động hóa luồng vật tư +1
+@vn 2~Tại Việt Nam, Viettel Post +1
+@agvamr 3~AGV truyền thống bám theo +1
+@xetai 4~Mô hình thuộc dạng xe chở tải
+@uwb 5~UWB (băng siêu rộng)..khảo sát vị trí nút
+@lidar 5~Lidar, định vị và lập bản đồ..đặc điểm bề mặt
+@bangtag 5~AprilTag trên tường Camera phát hiện..hiệu chuẩn
+@tuong 5~Đề tài chọn AprilTag gắn trên tường +1
+@bangtu 4~Băng từ Cảm biến từ..trên mặt sàn
+@odotich 4~Odometry Ước lượng chuyển động..độ trượt
+@sabanhop 6~Sa bàn dán được thẻ cố định
+@tieuchi 6~Phương pháp định vị được chọn theo
+@kethop 6~Đề tài kết hợp định vị tương đối
+@baco 6~Khi nhận được thẻ hợp lệ, odometry
+@khongthay 6~Khi không thấy thẻ, xe đi tiếp
+@tinhmoi 7~Tính mới của đề tài
+@uunhuoc 7~Ưu điểm của giải pháp +1
+@gioihan 8~Đề tài chưa đánh giá đầy đủ trên mặt bằng +1
+@vatdd 8~Chưa xét đầy đủ lập đường
+@pi4 9~Raspberry Pi 4 Model B bản 4 GB được chọn +1
+@ubuntu 9~Máy chạy Ubuntu Server
+@esp20 9~ESP32 nhận các việc cần chu kỳ ổn định +1
+@moc 9~Định vị bằng thị giác có ba hướng +1
+@K 10~Trong đó fx và fy là tiêu cự
+@zhang 11~Hiệu chuẩn camera xác định hai nhóm +1
+@zhang2 11~H được xác định từ các cặp điểm +1
+@hamming 12~Họ tag36h11 dùng lưới mã +1
+@timthe 12~Trên ảnh mức xám, thuật toán +3
+@hainghiem 13~Mẫu phẳng luôn cho hai nghiệm +2
+@canhthe 13~Sai số tương đối của chiều sâu +1
+@tz 13~Cần phân biệt thành phần tz +1
+@ippe 13~IPPE giải tư thế của mẫu phẳng +1
+@ippe2 14~Dấu của b không xác định được..có hai nghiệm
+@ippe3 14~Hai nghiệm được xếp theo sai số +1
+@bathe 14~Khi có từ ba thẻ, thẻ lệch quá
+@trongso 14~Thẻ gần và nhìn thẳng có trọng số
+@lm 14~Bài toán được giải bằng thuật toán Levenberg
+@chitieu 16~Chỉ tiêu nhóm đặt ra là sai số
+@vatlieuxe 17~Tâm xe là trung điểm đoạn nối
+@trucros 17~Hệ tọa độ theo quy ước ROS +2
+@giathiet 18~Mô hình động học trong mục này dựa trên
+@thangquay 18~Xe đi thẳng khi vL = vR
+@w1 19~Trọng số đang dùng w = 1,0
+@diemgiua 19~Lấy hướng tại điểm giữa..(Hình 3.2)
+@tichluy 19~Odometry chỉ dựa trên phép đo bên trong
+@dcmatnhan 21~Ba loại trong bảng đều đủ mô-men +4
+@dcsan 21~Trên sàn, xe khung mới tăng tới +1
+@kgkhung 20~Khung mới cân được m = 2,75 kg +2
+@phangiai 22~Độ phân giải được cố định
+@conquay 23~Góc hướng của odometry lấy từ con quay
+@dungyen300 23~Khi xe đứng yên liên tục 300 ms +1
+@mat1cb 23~Mất một cảm biến chỉ làm mất..cảnh báo pin
+@trungvi 24~Lọc trung vị làm quyết định dừng trễ
+@can 24~Công tắc cần lăn V-156-1C25 ở cản +2
+@coi1 24~Còi chủ động 5 V được đóng cắt
+@haipin 25~Hai khối pin tách đường dương +1
+@hx3s 25~Mạch HX-3S (Hình B.4) mắc giữa +1
+@nguong3s 25~Ngưỡng cảnh báo 10,5 V
+@haitang 26~Điện áp khối 3S thay đổi từ 12,6 V +2
+@lm2596 26~LM2596 chuyển mạch ở 150 kHz +2
+@pi15w 26~Raspberry Pi 4 được cấp từ khối 1S
+@l298 26~Tốc độ được điều chỉnh bằng điều chế độ rộng xung..chu kỳ nhiệm vụ D
+@l298luong 26~Khóa công suất của L298
+@bss 26~Raspberry Pi 4 và ESP32 cùng mức logic 3,3 V +2
+@agvlink1 27~Hai tầng nối qua dịch vụ agv-link +1
+@tangtren 27~Dịch vụ định vị phát hiện AprilTag +1
+@tangduoi 27~Tầng dưới chạy trên ESP32
+@khungxe 28~Khung quyết định khoảng cách hai bánh +1
+@khungmoi 28~Khung mới (bản V11) gồm hai tầng +2
+@petg 29~Các tầng được in bằng nhựa PETG..tốt hơn PLA
+@cam143 30~Tâm mặt kính camera nằm trước tâm xe
+@sautag 32~Sáu dấu chuẩn họ tag36h11
+@khongthe 32~Theo dự đoán hình học, 154 +1
+@phongthu 33~Từ ngày 20/12/2026, xe chạy trên khung mới +1
+@roi 34~Hằng số thời gian 1 ms đủ để
+@q20 34~Q20 (IRF4905) được dùng để bảo vệ +1
+@crowbar 34~Khi điện áp đường 5V vượt ngưỡng
+@r50 34~R50, R52, R53 dùng cầu nối 0 Ω
+@pcb 35~Bo ESP32 làm trên phíp một lớp đồng +1
+@uart4 35~UART dùng UART4 của Raspberry Pi
+@enio0 35~GPIO22 và GPIO17 nối tới chân EN +1
+@banco 36~Chụp bàn cờ ô 25 mm +1
+@k3 36~Mô hình khóa k3 được chọn vì
+@c640 36~Cố định độ phân giải làm việc 640 × 480
+@x127 36~01/01/2027, cấu hình dùng x = 0,127 m..vị trí lắp
+@rollyaw 36~Roll và yaw mới được ước lượng
+@docthe 37~Phép kiểm này có ba giới hạn +1
+@quay10 37~Giá trị được kiểm bằng cách quay tay
+@keo1760 37~Hai sai lệch dưới 1 %
+@s800 37~Xe được cho chạy thẳng 800 mm +1
+@sse 38~Hai lượt sau lặp lại cùng số thước +2
+@B3 38~Khung cũ dùng B = 169 mm +3
+@goto1 39~Luồng điều phối kiểm tra điều kiện chạy +2
+@pi200 39~Theo Hình 4.2, các vòng cần đáp ứng nhanh +1
+@loop4 40~Chân động cơ được đặt về..ngay trong lượt đó
+@uutien 41~Thứ tự ưu tiên trong một lượt
+@namdv 41~Tầng trên gồm năm dịch vụ
+@agvloc3 42~agv-loc nạp cấu hình +3
+@link2 42~agv-link là tiến trình duy nhất
+@link3 42~Dịch vụ gửi PING mỗi 200 ms
+@pcnt 42~PCNT là bộ đếm 16 bit
+@bias 42~Bias (độ lệch không) được ước lượng lại +2
+@loimpu 42~Khi con quay lỗi quá 5 lần
+@loc1 43~Lọc giải mã: số bit sai
+@loc2 43~Bộ lọc thô trên Raspberry Pi
+@nhieuthe 43~Khi thấy nhiều thẻ, tư thế xe +1
+@ngoailai 43~Tư thế mới được nhận khi lệch +1
+@posedung 43~Khung $POSE,seq,x,y,θ..200 mrad/s
+@hold 44~Nhánh HOLD tránh nhận tư thế
+@nofix 44~Khi chặng kết thúc tại đó, ESP32 tắt động cơ +3
+@quet 44~Khi xe dừng ở mốc hoặc điểm rẽ..1 m (giá trị mặc định
+@quet2 44~Các thẻ thỏa điều kiện xếp
+@quet3 45~Có POSE thì dừng quét
+@quet4 45~Quét hết danh sách
+@cong6 45~Khi hiệu chỉnh bị tắt (fix off) +4
+@luoi 46~Bản đồ gồm hai mảng 48 × 48 ô
+@o350 46~Tâm ô phải cách biên
+@bfs 46~Wavefront là tìm kiếm theo chiều rộng +1
+@bfs3 46~Nếu ô xuất phát vẫn bằng −1 +1
+@gotonak 46~Khi nhận lệnh GOTO, ESP32 từ chối..không thuộc vùng lập đường: NAK STATE.
+@ne 47~Né vật do agv-map trên Raspberry Pi đảm nhiệm +2
+@pha 47~AIM chọn hướng, ROTATE quay tại chỗ..profile.
+@drive 48~Khi rem ≤ 2 mm, xe đã tới đích chặng +1
+@kep30 48~Giới hạn thứ hai giữ tốc độ
+@pidts 49~Với Kd = 0, bộ điều khiển là bộ PI
+@pidtc 49~Hệ số được chọn bằng thử – sai
+@pidchon 49~Bộ 0,5 / 0,8 được chọn vì +1
+@pid16 49~Ngày 02/01/2027, khi kê bánh..Trong 16 lượt, không
+@pid16b 50~lượt nào xác lập dưới 0,5 s +3
+@pidnguon 50~Khi giữ PWM 85/255 +1
+@pidtt 51~Bộ bám đường tạo vận tốc theo profile
+@can2 51~Thành phần căn bậc hai
+@v32 51~Quãng đường phanh từ vận tốc
+@khung 52~Mỗi khung là một dòng ASCII +2
+@ack8 52~ESP32 trả ACK khi chấp nhận lệnh +1
+@ping3 52~PING gửi mỗi 200 ms khi chạy +1
+@i2c 53~Khi một thiết bị lỗi 3 giao dịch
+@tofts 53~Ngưỡng lớn nhất là 200 mm +2
+@sse5 53~AGV Map đẩy trạng thái
+@api 53~API điều khiển chỉ nhận yêu cầu
+@hb3 53~Máy chủ gửi PAUSE khi trình duyệt mất
+@khancap 53~Dừng khẩn cấp là công tắc pin +1
+@antoan 53~Firmware kiểm tra an toàn ở mọi lượt +1
+@b43link 54~LINK – mất liên lạc Quá 500 ms..PAUSE LINK
+@mat60 54~Khi mất Raspberry Pi quá 60 s +1
+@coi5 54~Các nguồn cảnh báo dùng chung còi +1
+@live 55~AGV Live (cổng 8083) hiển thị ảnh
+@live3 55~Để kiểm chứng tư thế, xe được đặt +2
+@map1 55~Người vận hành gửi GOTO, GO
+@tune 56~Khi xe dừng vì ToF hoặc cản lúc đang chạy +2
+@quyen 56~Tại mỗi thời điểm chỉ một trình duyệt +1
+@A 57~Sai số thật A Tâm trục hai bánh đo bằng thước..Chỉ tiêu chính
+@B 58~Lệch tư thế tự báo B..không thay A
+@C 58~Hiệu chỉnh BLEND C..không phải sai số định vị
+@b53 59~Sau khi chốt ID2 (−426; −10; 180°)..0,69 – 0,70
+@b53b 59~Ba lần đo với ID1 cùng một chỗ +1
+@so8 61~Sai số thật ở các lượt hợp lệ +1
+@lap12 62~Hai lượt đầu cho trung bình +1
+@vong3 63~Sai số không tích lũy qua ba vòng +1
+@pin11 63~Điện áp nhỏ nhất 11 216 mV +2
+@kebanh 63~Khi kê bánh, PWM 100 %, không qua PID +3
+@at9 64~Cả 9 lần yêu cầu dừng
+@can4 64~Hai cản bên trái nối song song +1
+@can44 65~Cả bốn cản đều báo đúng vị trí +1
+@id7 65~Thẻ ID7 lệch 349 mm
+@tinh8 65~Để kiểm tra định vị tĩnh, xe được đặt +1
+@tinh24 66~Xét từng lần đo, 6/7 điểm +2
+@den 66~Trong điều kiện ánh sáng phòng thử
+@encl 66~Trong hai lần cho xe tự chạy quét thẻ +2
+@m77 66~Ở lần chạy lộ trình bốn mốc
+@m77b 67~vượt chỉ tiêu 30 mm, trong khi odometry +1
+@luot10 67~Cả 10 lượt có sai số vị trí dưới 30 mm +1
+@thieu18 67~Năm lượt bật đều dừng thiếu +1
+@id8 67~Đo lại sau đó, y của ID8 +1
+@chua12 67~Trên quãng 12 m, bật hiệu chỉnh chưa +1
+@xenke 67~Mỗi lượt gồm 6 vòng (12 m) +1
+@khai100 68~Phép thử này tách riêng vai trò +1
+@sau6 68~Ba lượt tắt dừng cách đích 97 – 107 mm +1
+@sau6b 68~Giới hạn: mỗi chế độ ba lượt
+@b517a 69~Tới đích ≤ 30 mm Khung cũ 3/12 lần..chỉ ở một đích
+@b517b 69~Hướng tĩnh ≤ 2° Khung cũ 2,1..chỉ ở một ô
+@b517c 69~Qua tâm ô ≤ 50 mm Năm mốc..năm mốc đã đo
+@b517d 69~Xác lập < 0,5 s Kê bánh, không tải..Chưa đạt
+@b517e 69~Vọt lố < 15 % Bộ 0,5 / 0,8..Chưa đạt trên sàn
+@b517g 69~Camera ≤ 25 mm Lệch thước tới 29 mm..Chưa đạt
+@b517h 69~Tự dừng an toàn ToF 3/3..Đạt phần đã thử
+@b517i 69~Tự né vật cản 24/12: 0/6 lượt..một kiểu đặt thùng
+@kltam 70~Khi tư thế đầu sai 100 mm, AprilTag kéo xe
+@klyen 70~Tư thế chỉ chỉnh khi xe đứng yên +1
+@klsan 70~Sàn không phẳng làm bánh bi cầu kẹt
+@htbanh 70~Thay bánh bi cầu bằng bánh xoay +1
+@htlech 70~Tìm nguồn gây lệch hệ thống +2
+@htkal 70~Hợp nhất tư thế khi xe đang chạy bằng +1
+@b41link 41~agv-link Giữ cổng UART, PING 200 ms..Trực tiếp qua UART
+@b41cam 41~camlive Phát luồng MJPEG..cổng 8081
+@b41loc 41~agv-loc Phát hiện AprilTag, giải tư thế Gửi POSE ≤ 2 Hz
+@b41map 42~agv-map Giao diện AGV Map, cổng 8082
+@b41tag 42~agv-tag Giao diện AGV Live..Không mở esp.sock
+@bc4 114~Điều kiện đứng yên |v| < 50 mm/s..chờ 2 000 ms, tối đa 2 lần
+@bc11 118~1 Pin 1S cạn 250 / 250 ms, liên tục..lặp mỗi 20 s Thấp nhất
+@b43pin3 54~BAT3S – pin 3S 10,5 V cảnh báo..PAUSE
+@b43pin1 53~BATT – pin 1S 3,4 V cảnh báo; 3,3 V dừng
+@go 116~PAUSE – Tạm dừng; GO để chạy tiếp GO – Chạy tiếp đường đi đã có
+@chot 120~Thêm so với Pi 2.8.0
+@chot2 120~Chốt chặn POSE chưa có phép thử riêng
+@bd14 126~Nhiều thùng 15 × 40 cm +2
+@bd15 127~Ngày Ô; tâm ô (mm)..hướng
+@b517web 127~Hai mốc không đo bằng thước
+@odo1 1~Odometry từ encoder và con quay có tần số cao..thấy dấu mốc
+@tt25 2~năm 2025 toàn cầu tiêu thụ..chiếm 47 %
+@pa 2~PA Automation đã phát triển..phải nhập khẩu
+@bonhuong 5~Bốn hướng liên quan trực tiếp..AprilTag
+@fang 5~Trên xe nâng trong kho..hai tuyến
+@huang 5~Huang và Lin đặt..bù hình học
+@motcam 6~Đồ án định vị bằng một camera..Raspberry Pi 4
+@the6d 6~Thẻ họ tag36h11 in..sa bàn
+@muctieu 7~Mục tiêu của đề tài là..ESP32
+@danhgia 7~Kết quả được đánh giá..Chương 5
+@doituong 7~Đối tượng nghiên cứu là robot..tham chiếu
+@pp3 8~Đề tài dùng ba phương pháp..phân tích sai số
+@phamvi 8~Kết quả thu được trong phạm vi..công nghiệp
+@tocdo8 8~Tốc độ tối đa đang đặt..khảo sát đầy đủ
+@meo 10~Camera thực tế có méo..Brown – Conrady
+@khumeo 10~Phép khử méo giải ngược quan hệ này
+@rms11 11~Trong đó N là số ảnh..với dữ liệu
+@chuoi 11~Chuỗi biến đổi qua hệ trung gian..phải khớp
+@lm20 14~Tư thế cuối cùng làm nhỏ nhất..mọi thẻ
+@ma15 15~Mã nguồn, dịch vụ nền..chương trình nền
+@hdh15 15~Hệ điều hành, lập trình từ xa..nội bộ
+@py15 15~Python cho xử lý ảnh..thực thi
+@eda15 15~Thiết kế sơ đồ nguyên lý và mạch in..chế tạo
+@cv15 15~OpenCV, NumPy, pupil-apriltags..phát hiện AprilTag, trả về mã định danh và bốn góc thẻ
+@yeucau 16~Các yêu cầu xuất phát từ..Bảng 3.1
+@vong20 20~Với chu vi lăn thực tế..cần thiết của bánh
+@kl20 20~Khối lượng toàn bộ xe..đủ mô-men
+@dcnhan 21~Động cơ đang dùng không còn nhãn..tốc độ cần
+@nv22 22~Chương trình đặt Nv..mm/xung
+@dlan 22~Đường kính lăn hiệu dụng..đã hiệu chuẩn
+@gocnhin 23~Góc nhìn ngang / dọc 46,6° / 35,7°
+@ina24 24~INA219 mắc nối tiếp..pin cạn
+@dong25 25~Dòng đo bằng đồng hồ..tải đầy
+@camlive27 27~Camera cấp ảnh cho dịch vụ camlive..vòng điều khiển động cơ
+@len28 28~Chiều lên mang trạng thái..phản hồi lệnh
+@nang76 28~Động cơ và bánh được nâng thêm 7,6 mm
+@tru45 30~Trụ đồng lục giác 4,5 mm..(50 + 35)
+@pi30 30~Raspberry Pi 4 đặt gần camera..xe rung
+@bando31 31~Bản đồ dùng hệ tọa độ Descartes..kim đồng hồ
+@dich32 32~Điểm đích dùng để kiểm tra..sai số tăng
+@can33 33~Bốn công tắc cản chia..H45
+@khoi35 35~Linh kiện được bố trí theo khối..đường dây
+@cap6 35~nối bằng cáp 6 sợi
+@ngoai36 36~Tham số ngoại gồm vị trí..xuống sàn
+@n10 37~Trong đó N10 là số xung..hai bánh
+@luong39 39~Hình 4.1 gồm hai luồng..đang RUN
+@pausemoi 41~Mọi điều kiện dừng dẫn tới PAUSE..STALL
+@gd1 42~Giai đoạn 1 đọc tối đa 2 khung..4.2.3)
+@kq43 43~Trọng số con quay đang dùng..con quay lỗi
+@quetvao 44~Nếu thẻ đã nằm trọn..POSE ngay
+@posefix 45~Hình 4.6 trình bày trình tự..POSE_FIX
+@tune2 47~Khi bật chế độ tự né..mặc định tắt
+@pid2bo 49~Hai bộ 0,3 / 0,6 và 0,5 / 0,8..chưa đạt tiêu chí
+@vbt 53~tính theo tốc độ đặt..tốc độ đo
+@nha 53~Ngưỡng nhả bằng..xe tiến
+@ba3 53~Raspberry Pi chạy ba máy chủ web..AprilTag
+@b43tof 54~TOF – vật cản..PAUSE
+@b43bounds 54~BOUNDS – sát biên..PAUSE BOUNDS
+@b43stall 54~STALL – kẹt bánh..Lần 3: PAUSE
+@xe57 57~Phòng thử (từ 20/12)..(Bảng D.10)
+@kcu57 57~Số liệu trên khung cũ..đối chiếu
+@noi58 58~Nội camera Bàn cờ..640 × 480
+@khop58 58~Sai số khớp mô hình
+@dinh59 59~Tốc độ đỉnh trung bình..18 %
+@tc60 60~So với tiêu chí đặt khi kê bánh..3 %)
+@goc60 60~Bốn trong năm phép thử..góc lớn
+@sbh61 61~Cơ chế SET – BLEND – HOLD được kiểm tra..một lần
+@td61 61~Tạm dừng trên đường chữ L..giữa hành trình
+@ss61 61~Chạy có localize song song..14 mm theo y
+@bl61 61~BLEND tại (5; 1)..giữa các vòng
+@so12 62~Thay số với n = 12..mm²
+@lech12 62~Chỉ 3/12 lần đo..sai lệch cố định
+@quay63 63~+90 +89,8..+1,8 2
+@tof63 63~ở 200 mm/s, ToF kích hoạt..140 mm/s
+@dientro 64~Cả 9 lần yêu cầu dừng..1 lần
+@the10 65~Tọa độ mười thẻ AprilTag..450 mm
+@motthe66 66~Tại điểm này, quan sát thẻ ID2..một thẻ
+@rms66 66~Tính theo RMS, sai số..khỏi tính toán do xe đặt nhầm một ô
+@tat66 66~Tắt 0 99,7 %..0,20 px
+@kin67 67~Xe chạy lộ trình kín..mỗi chế độ 5 lượt
+@bat45 67~Cả 10 lượt có sai số vị trí..bật 4/5
+@cuoi67 67~Tại điểm cuối, tư thế camera lệch..1,6°
+@sau68 68~xe chạy sáu lượt..mỗi mốc
+@ne69 69~Tự né thùng thật: ngày 24/12..D.14)
+@truot69 69~Khi dò thẻ, encoder ngừng đếm..578 mm
+@xa69 69~Một thẻ ở xa có thể cho..cổng lọc
+@kl70 70~Trên khung hiện tại, sau khi hiệu chuẩn..AprilTag
+@tat70 70~Tắt AprilTag: trung bình..ít lượt
+@quang70 70~Quãng dừng sau khi ToF..không tự biết
+@trung75 75~Khung không xét trùng..bỏ qua
+@odo20 75~Chu kỳ gửi ODO thực tế..20 ms
+@pidtruoc 75~PID tính trước điều hướng..đều nhau
+@tran 75~Nhận biết tràn bộ đếm..±30 000
+@loc75 75~Các cổng lọc còn lại..tọa độ
+@xa175 75~Giới hạn xa 1,75 m..167 mm
+@guidung 76~Chỉ gửi khi xe đứng yên..trễ ảnh
+@gui2hz 76~Khoảng cách hai lần gửi POSE..2 Hz
+@aim76 76~Ngưỡng lệch hướng 0,087..còn lại
+@dwell76 76~Thời gian dừng tại node..DWELL
+@pi96 96~Vi xử lý Broadcom..USB
+@ub97 97~Ubuntu Server 22.04.5 LTS..64 bit
+@nvs97 97~NVS (Flash)..mất nguồn
+@nguon98 98~Nguồn vào 3S..của Q20
+@u21 98~Hạ áp 5 V U21..quá áp
+@u32 98~Đo nguồn động cơ U32..I²C
+@coi98 98~Còi BUZZER1..khi ngắt
+@enc98 98~R40– R43 = 10 kΩ
+@u31 98~Công suất U31..lọc nguồn động cơ
+@f60 99~Chống ngược cực D63..F60 ngắt
+@cut99 99~PI_PWR_CUT..dự phòng
+@b10 101~Chống dội / thời gian dừng..200 mm/s
+@en102 102~EN (khởi động lại)..R53 = 0 Ω
+@rms103 103~Sai số chiếu lại RMS..khử méo
+@uart113 113~GPIO8 (chân 24)..BSS138
+@chanvao 113~Chân chỉ vào..ngoài
+@bc5 115~Khoảng cách tối thiểu..200 mm
+@pid115 115~Kp / Ki / Kd..0,5 / 0,8 / 0
+@vt115 115~Vận tốc bám đường..100–400)
+@stop116 116~STOP – Dừng..đã có
+@exit116 116~EXIT – Tiến thẳng..1.8.3-bien)
+@turn116 116~TURN góc (mrad)
+@i2c117 117~Địa chỉ..0x29
+@odo117 117~ODO t_ms..20 ms)
+@range119 119~RANGE Ngoài phạm vi..vi
+@cs119 119~CS..Sai mã kiểm tra
+@pb120 120~AGV Map 3.0.0..(02/01/2027)
+@chot1 120~giữ lại POSE lệch odometry..trên xe
+@set122 122~Đặt tư thế lần đầu..Từ chối
+@d9 123~Tiến 1 027 1 014..0,1 3
+@d11 124~+y 8 −955..447
+@d12 124~Số tư thế (tâm ô × 4 hướng)..242/348
+@d13 125~3 lần NOFIX: trung bình 44 mm..mẫu nhỏ
+@d14 126~Lượt Bắt đầu thấy vật..Không
+@ba115 52~ở 115 200 bit/s
+@goi28 28~gói tư thế và lệnh chuyển động +1
+@goi27 27~Chiều xuống mang
+@kd0 49~Kd = 0 trong mọi lần thử
+@sig60 60~σ =
+@d2f 121~fx'; fy' sau khử méo..px
+@pose116 116~POSE x (mm), y (mm), θ (mrad) Gửi tư thế đo từ AprilTag để cổng POSE xét
+@goto116 116~GOTO x (mm), y (mm) Lập đường wavefront và chạy ngay
+@nopath 119~NOPATH, FULL..Lệnh GOTO bị từ chối
+@state119 119~STATE Không hợp..trạng thái
+@wall 119~WALL TURN khi cách tường dưới 350 mm
+@bang510 63~Sai số (°) Dịch tâm (mm) +90 +89,8..0,0 8
+@overlay 118~Ảnh có lớp phủ thẻ, số liệu..phát hiện
+=H4.7 47 Hình 4.7
+@km21 21~Hệ số dự trữ mô-men và tốc độ
+@dc20 20~Động cơ được chọn là 25GA370 của NOSTOP
+@khoi275 20~Kiểm lại với 2,75 kg..vẫn đủ mô-men
+@k2 38~Kết quả là kL = 0,11572 mm/xung..mm/xung và kR = 0,11683 mm/xung
+@lan22 69~Xác lập < 0,5 s Kê bánh, không tải, 22 lượt..Chưa đạt
+@sixl 69~Sai số xác lập < 3 %..Chưa đạt trên sàn
+@gt300 115~Gia tốc / giảm tốc 300 / 300..mm/s²
+@vmin40 115~Vận tốc nhỏ nhất của profile 40..mm/s
+@tof191 53~Dd = 170 + (40~140)..191 mm
+@bac17 17~Tới đích: Khung cũ trung bình 36,2 mm..tại một mốc
+@rms62 62~e‾ = 434..39,2 mm
+@nofix44 125~3 lần NOFIX: trung bình 44 mm..27 mm
+@thang60 60~Đi thẳng hai ô..11,0 mm
+@ngu140 64~ở 140 mm/s, rồi kích hoạt từng điều kiện dừng khi xe đang chạy
+@kh2 48~KH = 2,0..0,53 rad/s
+@zener 95~Bảo vệ SCR BT151-650R; diode Zener 1N4733A..5,1 V
+@keo10 33~Mỗi đường tín hiệu có điện trở kéo lên 10 kΩ..mạch lọc RC
+@thang103 103~Độ thẳng sau khử méo..khi chưa khử méo
+@o87 46~ở phòng thử hiện hành là 87 ô +1
+@bus400 53~Ba cảm biến dùng chung bus I²C 400 kHz..GPIO27)
+@vong59 63~Vòng 1 (131; 125) 16,0..133) 8,0
+@c42 22~Camera làm việc ở 640 × 480 +1
+@nhip20 9~trong vòng điều khiển 20 ms (50 Hz)
+@hd180 54~TIMEOUT – cả lệnh 180 s..quay: 30 s PAUSE TIMEOUT
+@rms34 6~IMU, encoder, RMSE mô phỏng là 0,34 m..80,08 m
+@enc34 113~GPIO34 / GPIO39 Encoder trái..kéo lên ngoài
+@fw18 120~so sánh bật/tắt hiệu chỉnh..1.8.3-bien
+@f20 95~Cầu chì PTC 4 A (F20)..(F21, F60)
+@coi13 54~Còi nối GPIO13 qua transistor..SS8050
+@sta200 117~STA t_ms..Mỗi 200 ms hoặc khi đổi trạng thái
+@v200 126~Điều kiện: AGV Map 2.9.3..200 mm/s
+@b168 38~Khung mới dùng B = 168,6 mm..168,6 mm
+@simc272 50~Ở 40 vòng/phút, ba bộ SIMC +2
+@d14h 126~Nhiều thùng 15 × 40 cm..chưa đo bề dài cả hàng
+@bt10 67~Cả 10 lượt có sai số vị trí dưới 30 mm
+@bd15b 127~02/01 (6, 3); (115; −125)..23 9,1
+@trucmotor 36~roll = 0,7° giữ theo..là −1,1°
+@motor21 21~Mô-men định mức của động cơ..chưa đo
+b0: lidar ; uwb ; sabanhop
+b1: tuong
+b2: tinhmoi
+b3: kethop ; odo1
+b4: agvamr ; xetai
+b5: phamvi ; gioihan ; tocdo8
+b6: esp20 ; tangtren ; tangduoi
+b7: pi4
+b8: F2.3 ; K
+b9: zhang ; ngoai36
+b10: zhang ; zhang2
+b11: hamming ; loc1
+b12: hainghiem ; ippe3
+b13: F2.15 ; canhthe ; sautag
+b14: meo ; khumeo ; F2.5
+b15: F3.2 ; F3.3 ; thangquay ; giathiet
+b16: diemgiua ; F3.10
+b17: w1 ; conquay ; dungyen300
+b18: vong20 ; F3.13 ; F3.14 ; F3.15 ; dcnhan ; dc20 ; khoi275 ; ? n = 60 × 200 / 204,64 ≈ 58,6 vòng/phút; KM = 0,045 / 0,020 ≈ 2,3; Kn = 88,9 / 58,6 ≈ 1,52.
+b19: F3.22 ; l298
+b20: haipin
+b21: bss ; F3.23
+b22: F3.26 ; n10 ; k2
+b23: phangiai ; ! Khi đổi cỡ ảnh theo tỉ lệ s thì fx, fy, cx, cy tính theo điểm ảnh cũng nhân s. Ví dụ từ 640 × 480 lên 1 280 × 960 thì fx tăng gấp đôi, nên K của cỡ cũ không dùng được.
+b24: k3
+b25: dungyen300 ; bias ; ? Góc trôi = độ lệch × thời gian = 0,1 °/s × 60 s = 6°.
+b26: loc1 ; F4.1 ; posedung ; loc2
+b27: cong6 ; F4.2 ; hold
+b28: F4.2 ; tinh24 ; ! Báo cáo chỉ ghi hai giá trị 0,5 và 0,2. Lý do chọn là cách nhóm giải thích: con quay giữ góc tốt trong thời gian ngắn, còn vị trí từ encoder trôi theo quãng đường.
+b29: guidung ; klyen
+b30: bfs ; F4.6 ; bfs3 ; ! Đi hết bốn hướng thì quãng đường = số bước × 250 mm. Đi chéo một ô chỉ dài 250 × √2 ≈ 354 mm, còn vòng hai cạnh là 500 mm, nên đường ít ô nhất chưa phải đường ngắn nhất theo hình học.
+b31: luoi ; bfs ; ! A* xét ô theo f = g + h, với g là số bước đã đi, h là ước lượng quãng còn lại. Khi h = 0 thì A* thành tìm kiếm theo chiều rộng. Báo cáo không so sánh hai cách.
+b32: F4.9 ; pidts ; pidtc ; pidchon ; nhip20 ; pid2bo ; lan22
+b33: pidtt ; can2 ; F4.12 ; gt300
+b34: khung ; F4.13 ; ack8
+b35: b43link ; mat60 ; ping3
+b36: F4.14 ; vbt ; trungvi ; tof191
+b37: ne
+b38: antoan ; pausemoi ; sse5 ; khancap
+b39: api ; quyen ; ! Hai mã 403 (máy không được phép) và 423 (người khác giữ quyền) lấy từ mã nguồn AGV Map, báo cáo không ghi.
+b40: b517a ; b517b ; b517c ; kl70 ; bac17
+b41: d12 ; khongthe ; docthe ; luot10 ; nofix44
+b42: A ; B ; m77 ; m77b ; F5.4
+b43: F2.8 ; rms11 ; khop58
+b44: goc60 ; so8 ; m77 ; m77b ; thang60 ; F5.4
+b45: quay63
+b46: at9 ; can44 ; b517h ; ngu140
+b47: den ; tat66 ; htbanh
+b48: ne69 ; d14 ; bd14
+b49: encl ; truot69 ; the10
+b50: chua12 ; sau6b
+b51: b517a ; b517d ; b517g ; muctieu
+b52: hold ; thieu18 ; htkal ; luot10 ; ! Kalman cần phương sai nhiễu của odometry (Q) và của thẻ (R), nhóm chưa đo đủ. Kalman cũng chỉ giảm sai số ngẫu nhiên, không khử sai lệch cố định như 18 mm theo y.
+b53: B3
+b54: docthe
+b55: trucmotor ; x127 ; rollyaw ; cuoi67
+b56: rms66 ; ! Cự ly 1,25 m và 1,50 m của từng điểm đặt nằm trong nhật ký đo, báo cáo chỉ ghi kết quả chung.
+b57: m77b ; htbanh ; htkal ; b43stall ; F5.4
+b58: gioihan ; can ; khancap ; htbanh
+b59: kcu57 ; xe57
+b60: b517d ; pid16 ; pid16b ; pidnguon ; pidchon ; sixl
+b61: motthe66 ; the10 ; xa69 ; hold
+b62: loop4 ; H4.3 ; cong6 ; bfs3
+b63: F4.1 ; nhieuthe
+b64: bfs ; F4.6 ; bfs3
+b65: bfs3 ; ! Mỗi chỗ rẽ xe phải dừng và quay 90°, nên hai đường cùng số ô có thể tốn thời gian khác nhau. Lan sóng chỉ đếm số ô, không đếm số lần rẽ.
+b66: F4.7 ; kep30 ; drive ; kh2
+b67: ngoailai ; cong6
+b68: quet ; quet2 ; quetvao ; quet3 ; quet4
+b69: nofix
+b70: bias
+b71: F4.11 ; can2 ; vmin40
+b72: F4.9 ; kd0 ; ! P = Kp·e phản ứng theo sai lệch hiện tại. I = Ki·Σe·Δt cộng dồn tới khi sai lệch về 0. D hãm theo tốc độ thay đổi của số đo, nên khuếch đại nhiễu encoder. Báo cáo không ghi phần giải thích này.
+b73: tune ; ne ; ne69
+b74: loop4 ; H4.3
+b75: antoan ; H4.3c
+b76: uutien ; H4.3c
+b77: gd1 ; agvloc3 ; H4.4
+b78: cong6 ; H4.6
+b79: pha ; H4.8
+b80: goto1 ; H4.1
+b81: antoan ; loop4 ; ! Nếu một việc ngồi chờ t giây thì xe đi thêm v × t mà chưa xét an toàn. Ví dụ chờ 0,5 s ở 140 mm/s là 70 mm.
+b82: vattu ; phamvi
+b83: bangtu ; uunhuoc ; ! Đồ án không đo so sánh trực tiếp với xe bám băng từ.
+b84: luoi ; htbanh ; ? Giới hạn bản đồ: 48 ô × 250 mm = 12 000 mm = 12 m mỗi chiều. ; ! Thẻ lớn hơn và camera tốt hơn là ý mở rộng: cạnh thẻ trong ảnh = fx·L/Z, muốn nhìn xa gấp đôi mà giữ nguyên số điểm ảnh thì cạnh thẻ phải gấp đôi.
+b85: id8 ; htlech ; htkal ; thieu18 ; ! Báo cáo chỉ liệt kê các hướng, không xếp thứ tự. Thứ tự trong câu trả lời là gợi ý.
+b86: guidung ; htkal ; ! Sai lệch do trễ = tốc độ × độ trễ. Ví dụ 140 mm/s × 0,2 s = 28 mm, nên phải ghi thời điểm chụp và cộng quãng đã đi thêm.
+b87: ne69 ; htbanh ; ! Tăng lề quanh ô vật cản là ý mở rộng. Hiện ô bị chặn khi cách vật dưới 150 + 50 mm + nửa nét vẽ.
+b88: bc4 ; cong6 ; H4.6a ; m77b ; F5.4
+b89: the10 ; id8 ; ! Trung bình có trọng số: x = Σ(wi·xi) / Σwi, lần đo có độ lệch chuẩn nhỏ thì wi = 1/σi² lớn.
+b90: ! Báo cáo chỉ làm một xe. Ý mở rộng: một bộ điều phối giữ vị trí và lộ trình mọi xe, mỗi ô chỉ cấp cho một xe tại một thời điểm, và có cách gỡ khi hai xe chờ nhau.
+b91: m77 ; m77b ; F5.4 ; ! Bài học rút ra là ý riêng của người trả lời, báo cáo không có mục này.
+b92: loc2 ; nofix ; khongthay ; ! Dự phòng nhiều thẻ và kiểm tra thẻ định kỳ là ý mở rộng.
+b93: den ; tat66 ; htbanh
+b94: encl ; quang70 ; htbanh
+b95: ! Báo cáo không khảo sát tác động tới việc làm. Ý mở rộng: nêu cả hai mặt (giảm việc đẩy, bê lặp lại; phát sinh việc vận hành, bảo trì) rồi nói rõ đồ án chỉ làm phần kỹ thuật.
+b96: gioihan ; ! Trách nhiệm pháp lý khi có va chạm là ý mở rộng, tùy quy định và hợp đồng giữa bên làm, bên lắp và bên vận hành.
+b97: api ; live ; ! Quyền riêng tư là ý mở rộng: xử lý ảnh ngay trên xe, không lưu ảnh có người, giới hạn người xem và báo cho người lao động.
+b98: vn ; phamvi
+b99: hx3s ; nguong3s ; ! Thu hồi và tái chế pin báo cáo không nói tới, chỉ nên trả lời đây là yêu cầu khi triển khai.
+b100: F4.2 ; htkal ; ! Mô phỏng thử Kalman dùng nhiễu odometry giả định nên không đưa vào báo cáo. Công thức: K = P / (P + R).
+b101: F4.7 ; htkal ; ! LQR: ω = −K1 × lệch ngang − K2 × lệch hướng, với K làm nhỏ nhất J = Σ(xᵀQx + uᵀRu). Lý do chưa dùng là ý mở rộng.
+b102: ! Vị trí mới = cũ + K × (thẻ báo − cũ). Thẻ dán lệch 20 mm thì lần nào cũng báo lệch 20 mm, sửa nhiều lần xe sẽ hội tụ về chỗ lệch 20 mm. Trung bình chỉ giảm phần ngẫu nhiên.
+b103: H4.3a
+b104: ack8 ; trung75 ; H4.3a ; H4.4c
+b105: pausemoi ; H4.3c
+b106: H4.3c
+b107: odo20 ; H4.3d
+b108: pidtruoc ; H4.3d
+b109: H4.3e1 ; H4.3e2
+b110: pcnt ; tran ; H4.3f
+b111: nofix ; H4.3g
+b112: b43stall ; H4.3h
+b113: loc75 ; H4.4a ; loc2
+b114: ngoailai ; H4.4b
+b115: gui2hz ; posedung ; H4.4c
+b116: link2 ; H4.5
+b117: ping3 ; H4.5a
+b118: H4.5c
+b119: H4.6a
+b120: H4.8a
+b121: aim76 ; H4.8a
+b122: drive ; H4.8c
+b123: H4.8d
+b124: thieu18 ; luot10
+b125: kin67 ; bat45 ; ? Độ lệch chuẩn tính từ năm lượt trong Bảng 5.15: s = √( Σ(xi − x̄)² / (n − 1) ), n = 5.
+b126: sau6 ; m77b ; chua12 ; F5.4
+b127: id8 ; chua12
+b128: exit116 ; range119
+b129: pcb ; eda15 ; ! Khoan lỗ, hàn linh kiện, đo chập và đo áp trước khi cắm ESP32 là việc nhóm đã làm, báo cáo không ghi.
+b130: pcb ; ! Lý do làm tay một lớp là ý mở rộng: chỉ cần một bo, linh kiện chân cắm nên đường mạch to, sửa được ngay.
+b131: pcb ; HB.1 ; ! Tác hại của dây nhảy (thêm hai mối hàn mỗi dây, dễ hỏng khi rung) là ý mở rộng.
+b132: khoi35 ; HB.1
+b133: q20 ; nguon98 ; ! MOSFET kênh P dẫn khi điện áp cổng – nguồn âm đủ lớn. Đấu đúng thì có điện áp mở cổng, đấu ngược thì không có nên Q20 khóa.
+b134: crowbar ; u21 ; zener
+b135: haitang ; lm2596 ; ? Nhiệt trên ổn áp tuyến tính P = (Uvào − Ura) × I. Qua 5 V: (5 − 3,3) × 0,3 = 0,51 W. Hạ thẳng từ 12 V: (12 − 3,3) × 0,3 ≈ 2,6 W.
+b136: haitang ; ! Lý do tách nguồn (một cảm biến bị chập thì ESP32 không sập theo) là ý mở rộng, báo cáo chỉ ghi cách cấp nguồn.
+b137: u32 ; ina24 ; dong25 ; haitang
+b138: r50 ; en102 ; ! Chia áp giữa 1 kΩ kéo lên của chip USB và 1 kΩ nối tiếp: 3,3 × 1 / (1 + 1) ≈ 1,65 V, đo được 1,67 V (nhật ký 20/11). Nối 0 Ω thì còn dưới 0,1 V.
+b139: F3.25 ; roi ; b10 ; can33 ; keo10
+b140: HB.1 ; ! IPC-2221, lớp ngoài: I = 0,048 × ΔT^0,44 × A^0,725, với A tính bằng mil². Đường 2 mm dày 35 µm có A ≈ 108 mil², ΔT = 10 °C thì I ≈ 3,9 A, lớn hơn 2 × 1,5 = 3 A khi hai động cơ cùng kẹt.
+b141: ! Báo cáo không ghi bước kiểm bo. Thứ tự: soi mối hàn và chiều linh kiện, đo thông mạch giữa 12 V, 5 V, 3,3 V với GND, cấp riêng phần nguồn, chỉnh 5 V, đo 3,3 V, cuối cùng mới cắm ESP32.
+b142: F3.24 ; ina24 ; ! Bản đầu đo pin 3S: 12,6 × 22 / (100 + 22) ≈ 2,3 V. Nếu giữ 100 kΩ cho pin 1S: 4,2 × 22 / 122 ≈ 0,76 V. Lịch sử đổi trị số nằm trong nhật ký.
+b143: haibaitoan ; vattu ; pa
+b144: bangtu ; uwb ; lidar ; bangtag
+b145: fang ; huang ; motcam ; ! Không so thẳng được vì khác xe, khác quãng đường và khác cách đo. Ý này báo cáo không ghi.
+b146: tieuchi ; sabanhop
+b147: muctieu ; danhgia
+b148: doituong ; pp3
+b149: moc
+b150: chuoi ; F2.10 ; F2.11
+b151: timthe
+b152: cv15 ; hdh15 ; py15
+b153: yeucau ; chitieu
+b154: vatlieuxe ; trucros ; A
+b155: giathiet ; encl
+b156: camlive27 ; tangduoi ; len28
+b157: khungxe ; khungmoi ; petg
+b158: cam143 ; pi30
+b159: bando31 ; phongthu ; dich32 ; o87
+b160: cap6 ; uart4 ; enio0 ; en102
+b161: banco ; c640 ; rms103 ; thang103
+b162: can
+b163: live ; live3
+b164: map1 ; quyen
+b165: bc11 ; coi5 ; coi1
+b166: i2c117 ; i2c ; mat1cb ; dungyen300 ; bus400
+b167: khung ; F4.13 ; ack8
+b168: A ; F5.2 ; cam143
+b169: A ; B
+b170: b53 ; b53b
+b171: dinh59 ; F4.10 ; sig60
+b172: sbh61 ; set122
+b173: td61 ; ss61
+b174: bl61 ; C
+b175: vong3 ; vong59
+b176: pin11
+b177: kebanh ; d9
+b178: can4 ; can44
+b179: tinh8 ; tinh24 ; rms66
+b180: pi96 ; dong25 ; pi15w
+b181: ubuntu ; ! Lý do chọn là ý mở rộng: bản Server không có màn hình đồ họa nên nhẹ máy, LTS là bản hỗ trợ dài hạn.
+b182: hdh15 ; ma15
+b183: pi200 ; mat60 ; b517h ; nhip20
+b184: namdv ; b41cam ; link2 ; b41map ; b41tag ; b41loc
+b185: ma15 ; namdv ; ! Thứ tự khởi động (agv-link, camlive trước, rồi agv-loc, agv-map, agv-tag) lấy từ tệp dịch vụ, báo cáo chỉ ghi tự khởi chạy.
+b186: namdv ; mat60 ; ! Thời gian bật lại 2 – 3 s lấy từ tệp dịch vụ systemd, báo cáo không ghi.
+b187: link2 ; link3
+b188: namdv ; agvlink1 ; ! Lý do tách (một phần lỗi không kéo cả hệ thống, sửa từng phần không phải dừng phần khác) là ý mở rộng.
+b189: b41tag ; gd1 ; ! Mức ưu tiên và giới hạn 400 MB RAM của agv-tag lấy từ tệp dịch vụ, báo cáo không ghi.
+b190: uart4 ; uart113 ; ! Khai báo UART4 trong tệp cấu hình khởi động và tắt SPI (dùng chung hai chân) lấy từ tài liệu trong mã.
+b191: py15 ; cv15 ; gd1 ; ! OpenCV, NumPy và pupil-apriltags có phần tính viết bằng C hoặc C++, Python chỉ gọi. Báo cáo không ghi ý này.
+b192: ippe ; F2.16 ; ippe2 ; F2.18 ; ippe3
+b193: bathe ; F2.19 ; trongso ; lm20 ; lm
+b194: dcnhan
+b195: s800 ; F3.27 ; sse
+b196: x127 ; ngoai36 ; cam143
+b197: pid16 ; pid16b ; pidnguon
+b198: chot1 ; xa69
+b199: khai100 ; sau68 ; sau6 ; sau6b
+b200: khai100
+b201: b517c ; b517web ; bd15b
+b202: b517a ; b517b ; b517c ; b517d ; b517e ; b517g ; b517h ; b517i
+b203: d14 ; bd14 ; v200 ; d14h
+b204: id8 ; d11
+b205: chua12 ; kltam ; bat45
+b206: khai100 ; sau6b
+b207: pidnguon ; htlech ; pidtc
+t0: bonhuong
+t1: the6d ; sautag
+t2: tinhmoi
+t3: esp20
+t4: hamming
+t5: banco
+t6: meo
+t7: thangquay
+t8: vong20 ; F3.13 ; dlan ; ? n = 60 × 200 / 204,64 ≈ 58,6 vòng/phút.
+t9: kl20
+t10: petg
+t11: l298luong
+t12: hx3s
+t13: gocnhin
+t14: uart4
+t15: pcb
+t16: link2
+t17: posedung
+t18: luoi
+t19: pha
+t20: pidts ; pid115
+t21: b43bounds ; hd180
+t22: sse5
+t23: live
+t24: so12 ; F5.1 ; rms62
+t25: so12 ; F5.1
+t26: khongthe
+t27: rms66
+t28: pin11
+t29: tof63
+t30: ! Nhật ký ngày 20/12: xoay tay 90° chỉ đọc 54,6°. Tỉ lệ = 54,6 / 90 ≈ 0,6.
+t31: b517i
+t32: bfs
+t33: bfs3
+t34: F4.2 ; cong6
+t35: hold
+t36: can2 ; F4.11
+t37: F4.9 ; ! Khâu I cộng dồn sai lệch: I = Ki·Σe·Δt, còn sai lệch thì còn tăng, nên chỉ dừng khi sai lệch về 0.
+t38: F4.1
+t39: quet2 ; F4.3
+t40: loop4
+t41: uutien
+t42: goto1
+t43: H4.4 ; agvloc3
+t44: loop4
+t45: htbanh
+t46: thieu18 ; htlech
+t47: bc4 ; H4.6a
+t48: ! Cấu hình biên dịch new_release chọn tệp src/hwtest/t08_path.cpp. main.cpp chỉ là khung trả PING. Báo cáo không ghi tên tệp.
+t49: kq43
+t50: bc4 ; F4.2
+t51: stop116
+t52: nha ; F4.14
+t53: o350 ; bc5
+t54: link2
+t55: ! Agvterm chỉ là chỗ gõ lệnh. agv-link vẫn gửi PING mỗi 200 ms nên watchdog 500 ms không cắt, xe chạy tiếp cho tới khi có lệnh pause hoặc stop.
+t56: ping3 ; ! Tên phiên NGHỈ và cách bật tắt (Agvrun 0, Agvrun 1) lấy từ phần mềm agv-link, báo cáo chỉ ghi PING 10 s khi nghỉ.
+t57: phangiai ; c640
+t58: ! Phần mềm camlive: 30 s không có ai xem thì tắt camera cho mát máy, có người xem thì bật lại. Báo cáo không ghi.
+t59: posedung
+t60: loc2 ; xa175
+t61: ! Tệp apriltag.yaml là nguồn duy nhất của bảng thẻ. AGV Map, agv-loc và AGV Live đều đọc tệp này. Báo cáo không ghi tên tệp.
+t62: ne
+t63: hb3 ; sse5
+t64: quyen
+t65: H4.1 ; ! Xe gửi mã khung phòng, AGV Map so với bản đồ đang mở. Cách đặt mã lấy từ phần mềm.
+t66: live ; ! AGV Live ghi lý do loại từng thẻ kèm số đo và ngưỡng, dùng đúng bộ lọc của agv-loc. Chi tiết này lấy từ phần mềm.
+t67: live
+t68: mat60 ; haipin
+t69: khancap
+t70: conquay ; ! Con quay nghiêng góc α thì chỉ đo được khoảng ω·cos α, nên số đo thiếu và xe quay quá. Ngày 20/12 cảm biến rớt khỏi đế, góc đo còn 0,5 – 0,6 lần.
+t71: ! Trong lúc nạp và khởi động, chân điều khiển động cơ chưa được đặt mức nên bánh có thể giật. Báo cáo không ghi bước này.
+t72: nvs97
+t73: pb120 ; chot2
+t74: H4.3a
+t75: odo20 ; H4.3d ; sta200
+t76: nofix
+t77: nofix
+t78: H4.3h
+t79: H4.4a
+t80: bathe ; H4.4b
+t81: gui2hz ; H4.4c
+t82: ping3 ; H4.5a
+t83: H4.5b
+t84: cong6
+t85: bc4
+t86: hold ; bc4
+t87: H4.8a
+t88: H4.8b
+t89: drive ; H4.8c ; ! Góc ngắm tới đích = atan2(lệch ngang, quãng còn lại). Lệch 5 mm khi còn 500 mm là 0,6°, khi còn 20 mm là 14°, nên càng gần càng dễ lắc.
+t90: H4.8d
+t91: dwell76 ; H4.8e
+t92: goto1
+t93: bat45 ; b517a
+t94: bat45 ; b517a
+t95: trucmotor ; rollyaw
+t96: pcb ; ! FeCl₃ hòa tan đồng: 2FeCl₃ + Cu → 2FeCl₂ + CuCl₂. Chỗ có mực che thì còn lại.
+t97: pcb
+t98: q20 ; ! Diode nối tiếp sụt khoảng 0,7 V: ở 2 A là 1,4 W. IRF4905 có điện trở dẫn cỡ 0,02 Ω: ở 2 A là 2² × 0,02 = 0,08 W. Báo cáo không so sánh hai cách.
+t99: crowbar ; nguon98 ; f20
+t100: haitang ; lm2596
+t101: u21 ; u31 ; ! Dung kháng Xc = 1 / (2π·f·C): tụ lớn trữ nhiều điện cho lúc tải tăng, tụ nhỏ dẫn tốt nhiễu tần số cao. Báo cáo chỉ ghi chung là lọc nguồn.
+t102: cut99 ; cap6
+t103: f60
+t104: coi98 ; coi1 ; coi13
+t105: enc98 ; chanvao ; enc34
+t106: eda15 ; ! DRC chỉ kiểm khoảng cách đường và danh sách nối dây. Nó không biết trị số đúng của linh kiện.
+t107: tt25 ; pa
+t108: agvamr
+t109: xetai
+t110: fang ; rms34
+t111: tieuchi
+t112: gioihan
+t113: doituong
+t114: pp3
+t115: moc
+t116: F2.8 ; rms11
+t117: tz
+t118: esp20
+t119: chitieu ; b517c
+t120: trucros
+t121: w1
+t122: F3.18 ; trungvi
+t123: goi27 ; goi28
+t124: khungmoi ; nang76
+t125: cam143 ; x127 ; b168
+t126: enio0
+t127: rms103 ; thang103
+t128: B3
+t129: bias
+t130: F4.13 ; khung
+t131: i2c ; bus400
+t132: quyen
+t133: khancap
+t134: A ; B
+t135: b53 ; b53b
+t136: so8
+t137: sbh61 ; set122
+t138: td61
+t139: can4
+t140: b517c
+t141: ubuntu ; ub97
+t142: ma15
+t143: link2
+t144: ba3
+t145: b41tag
+t146: pi4
+t147: pi200 ; nhip20
+t148: uart4
+t149: bathe
+t150: F2.19 ; trongso
+t151: dcnhan
+t152: x127
+t153: tru45
+t154: b517d ; pid16 ; pid16b ; pid2bo ; simc272
+t155: chot1
+t156: sau6
+t157: b517c
+t158: b517d
+t159: b517i ; d14
+t160: xe57
+f0: ! K = P / (P + R). Ví dụ P = 400 mm², R = 100 mm² thì K = 400 / 500 = 0,8: nghe thẻ 80 %.
+f1: ! P mới = (1 − K) × P. Ví dụ P = 400, K = 0,8 thì P mới = 0,2 × 400 = 80 mm².
+f2: ! Mỗi quãng chạy bằng odometry: P ← P + Q. P tăng thì K = P / (P + R) tăng theo.
+f3: ! J = Σ(xᵀQx + uᵀRu), x là độ lệch, u là lệnh lái. Q lớn thì bám chặt, R lớn thì lái êm.
+f4: ! Phương trình Riccati rời rạc cho cả hai: P = AᵀPA − AᵀPB(R + BᵀPB)⁻¹BᵀPA + Q. Kalman dùng cùng dạng với A, B thay bằng Aᵀ, Hᵀ.
+f5: F4.2 ; F4.7 ; htkal
+f6: esp20
+f7: b43link
+f8: F4.14 ; tof191
+f9: nha
+f10: bc4
+f11: F4.2
+f12: hold
+f13: luoi
+f14: o350 ; bc5
+f15: pid115
+f16: vt115
+f17: nofix
+f18: stop116 ; trung75
+f19: stop116
+f20: kq43
+f21: ba115
+f22: ping3
+f23: F4.13
+f24: uart4
+f25: enio0
+f26: phangiai ; c42
+f27: ! Phần mềm camlive: 30 s không có ai xem thì tắt camera. Báo cáo không ghi.
+f28: ba3
+f29: sautag ; the6d
+f30: loc2 ; H4.4a
+f31: cam143 ; x127
+f32: gd1
+f33: posedung
+f34: ! 1 rad = 180 / π ≈ 57,3°, nên 1 000 mrad = 57,3°. Đổi nhanh: độ = mrad × 0,0573.
+f35: ! Mốc đặt tên bằng một chữ cái từ a tới z nên tối đa 26. Lấy từ phần mềm AGV Map, báo cáo không ghi.
+f36: sse5
+f37: goto1 ; H4.1
+f38: quyen ; api ; ! Ba mã lấy từ phần mềm AGV Map: 403 sai máy, 409 sai lúc, 423 sai người. Báo cáo không ghi số mã.
+f39: tune2 ; ! Thời gian chờ mặc định 3 s, chỉnh 0,5 – 30 s, lấy từ phần mềm AGV Map.
+f40: ! Ngưỡng đặt trong phần mềm AGV Live: vùng cháy < 5 %, vùng tối < 5 %, tương phản thẻ ≥ 100, margin xấu nhất ≥ 50. Báo cáo không ghi.
+f41: live3
+f42: b43pin3
+f43: b43pin1
+f44: i2c117
+f45: nv22 ; k2
+f46: khancap
+f47: bc11
+f48: ! Khi nạp, chân điều khiển động cơ chưa được đặt mức nên bánh có thể giật. Báo cáo không ghi bước này.
+f49: ! Cấu hình biên dịch new_release chọn tệp src/hwtest/t08_path.cpp. Báo cáo không ghi tên tệp.
+k0: kq43 ; ! Số đo = góc thật × tỉ lệ. Muốn số đo đủ 90° khi tỉ lệ chỉ 0,6 thì xe phải quay 90 / 0,6 = 150°.
+k1: F4.1 ; ! Trong chuỗi này chỉ M_T_T (tọa độ thẻ) là riêng của từng thẻ, nên một thẻ lệch thì nghi dòng của thẻ đó.
+k2: F4.1 ; ! Trong chuỗi này B_T_C (camera trên xe) dùng chung cho mọi thẻ, nên mọi thẻ cùng lệch thì nghi vị trí camera.
+k3: gotonak
+k4: b43tof ; go
+k5: goto1 ; H4.1
+k6: loc2 ; xa175
+k7: encl ; quang70
+k8: can
+k9: mat60 ; bc11
+k10: phangiai ; c640 ; ! agv-loc từ chối chạy khi cỡ ảnh khác bộ hiệu chuẩn: lấy từ phần mềm.
+k11: quyen ; ! Mã 423 (người khác giữ quyền) lấy từ phần mềm AGV Map.
+N1: esp20 ; tangduoi ; agvlink1 ; b43link ; mat60
+N2: khung ; F4.13 ; ack8 ; H4.3a
+N3: F3.5 ; F3.9 ; F3.10 ; tichluy ; H4.3f
+N4: loc2 ; loc75 ; F2.15 ; F4.1 ; H4.4a
+N5: bc4 ; F4.2 ; hold ; H4.6 ; H4.6a
+N6: bfs ; F4.6 ; bfs3 ; o350 ; H4.7
+N7: F4.9 ; pidtc ; pidchon ; F4.11
+N8: loop4 ; gotonak ; stop116 ; H4.3e1 ; H4.3e2
+N9: F4.14 ; nha ; antoan ; uutien ; H4.3c
+N10: haipin ; b43pin3 ; b43pin1 ; bc11
+N11: goto1 ; quyen ; ne ; tune ; b517i
+N12: phongthu ; enio0 ; nvs97 ; ! Các bước xuất cấu hình phòng, build và kê bánh trước khi nạp lấy từ phần mềm, báo cáo không ghi.
+N13: F4.2 ; htkal ; ! K = P / (P + R); vị trí mới = cũ + K × (thẻ báo − cũ); P mới = (1 − K)·P; khi chạy tiếp P ← P + Q.
+N14: F4.7 ; htkal ; ! ω = −K1 × lệch ngang − K2 × lệch hướng, K làm nhỏ nhất J = Σ(xᵀQx + uᵀRu).
+L1.0: b43link
+L1.1: tangduoi ; nhip20
+L1.2: goi27 ; goi28 ; goto116 ; pose116
+L2.0: cs119 ; H4.3a
+L2.1: gotonak ; state119
+L2.2: ping3 ; link3
+L3.0: encl ; quang70
+L3.1: kq43 ; ! Góc thật = số đo / tỉ lệ. Con quay đo thiếu (tỉ lệ < 1) thì xe quay quá góc yêu cầu.
+L3.2: kethop ; tichluy
+L4.0: loc2
+L4.1: F4.1
+L4.2: F2.15
+L5.0: F4.2
+L5.1: bc4 ; cong6
+L5.2: hold
+L6.0: F4.6
+L6.1: o350
+L6.2: bfs3 ; nopath
+L7.0: ! I = Ki·Σe·Δt. Ki lớn thì I tích nhanh, phải vọt quá đích để e đổi dấu rồi mới nhả ra, nên tốc độ dao động.
+L7.1: pid115
+L7.2: b43stall ; H4.3h
+L8.0: gotonak ; ! loc = 0 nghĩa là ESP32 chưa nhận POSE nào nên vị trí không thuộc vùng lập đường.
+L8.1: state119 ; ! PAUSE chỉ nhận khi đang RUN: lấy từ firmware.
+L8.2: stop116 ; go
+L9.0: F4.14
+L9.1: can
+L9.2: khancap
+L10.0: bc11
+L10.1: b43pin3
+L10.2: haipin
+L11.0: goto1 ; klyen
+L11.1: quyen ; ! Mã 423 lấy từ phần mềm AGV Map.
+L11.2: tune2
+L12.0: ! Xe gửi mã khung phòng (bản tin ROOM). Mã khác bản đồ đang mở thì web chỉ cho mô phỏng: lấy từ phần mềm.
+L12.1: nvs97 ; ! Nạp firmware không xóa vùng NVS nên số chỉnh tay còn nguyên.
+L12.2: F4.1 ; xe57 ; ! Mỗi phòng có bảng tọa độ thẻ M_T_T riêng, dùng bảng cũ thì tư thế tính ra sai.
+L13.0: ! K = P / (P + R). R tăng thì mẫu số tăng nên K giảm.
+L13.1: ! Giữa hai lần thấy thẻ: vị trí = vị trí vừa sửa + quãng odometry, P ← P + Q.
+L13.2: ! Đứng yên thì Q = 0, sau n lần đo P = R / n, K = 1/n: 1, 1/2, 1/3…
+L13.3: ! Sai số trung bình của n lần đo = b + σ/√n. Phần σ/√n giảm về 0, phần lệch cố định b còn nguyên.
+L13.4: F4.2 ; htkal
+L14.0: ! J = Σ(xᵀQx + uᵀRu). R tăng thì đánh lái u đắt hơn, nghiệm tối ưu lái ít hơn.
+L14.1: ! Nghiệm tối ưu là K làm nhỏ nhất J với mô hình A, B và Q, R đã chọn. Đổi Q, R thì K đổi.
+L14.2: ! Kalman: Q, R là phương sai nhiễu đo được. LQR: Q, R là trọng số do người thiết kế chọn.
+L14.3: ! ω = −K1 × lệch ngang − K2 × lệch hướng.
+L14.4: F4.7 ; htkal
+g.tof: F4.14 ; vbt ; nha
+g.link: b43link ; ? Quãng xe đi thêm = tốc độ × thời gian = v × 0,5 s.
+g.blend: F4.2 ; bc4
+g.cong: bc4 ; cong6 ; H4.6a
+g.nak: gotonak ; state119 ; nopath ; ! Lệnh nào nhận ở trạng thái nào lấy từ firmware: STOP luôn nhận; PAUSE khi RUN; GO khi READY hoặc PAUSE; TURN khi IDLE hoặc DONE.
+g.song: bfs ; F4.6 ; bfs3
+g.enc: nv22 ; F3.5 ; ? Hệ số bánh trái 0,11572 và bánh phải 0,11683, lấy tròn trung bình 0,116 mm/xung.
+g.lech: ! Lệch ngang = L × sin(góc lệch). Ví dụ 1 000 mm × sin(1°) ≈ 17,5 mm.
+g.mrad: turn116 ; odo117 ; ! 1 rad = 180 / π độ. Độ = mrad × 0,0573; mrad = độ × 17,453.
+g.pin: b43pin3 ; b43pin1 ; bc11 ; nguong3s
+g.the: loc2 ; loc75 ; H4.4a
+g.px: F2.15 ; d2f ; sautag ; ? Chuyển vế (2.15): Δu = fx·L / Z = 745 × 0,1685 / Z.
+g.tam: x127 ; F4.1 ; ? Camera cách tâm xe a = 127 mm về phía trước: x xe = x camera − a·cos θ, y xe = y camera − a·sin θ.
+g.pidt: F4.9 ; pid115 ; ? Câu này cho sẵn tích phân Σe·Δt, nên u = 0,5·e + 0,8·(Σe·Δt).
+g.gio: F4.12 ; F4.11 ; ? Từ profile hình thang: t = L/v + v/a với a = 300 mm/s². Công thức (4.15) trong báo cáo là hạn chờ của một pha, không phải thời gian chạy.
+g.le: o350 ; b43bounds ; bc5 ; wall
+g.nofix: nofix ; bc4
+g.http: api ; quyen ; ! Mã trả về lấy từ phần mềm AGV Map: 403 sai máy, 409 đang chạy nên chưa làm được, 423 người khác giữ quyền lái.
+g.cs: F4.13 ; khung ; cs119
+g.mach0: lm2596 ; haitang ; ? P = (Uvào − Ura) × I = (5 − 3,3) × I. Báo cáo dùng đúng phép này: 1,7 V × 0,3 A = 0,51 W.
+g.mach1: F3.24
+g.mach2: F3.24 ; ? Chuyển vế (3.24): U1S = UADC × (R30 + R31) / R31.
+g.mach3: F3.25 ; roi
+g.mach4: F3.22 ; l298
+g.log:fix: F4.2 ; bc4 ; ? Khoảng lệch = √(Δx² + Δy²). Số liệu lấy từ nhật ký xe.
+g.log:toi: F5.2 ; B ; ! Số liệu lấy từ nhật ký xe. Thay vào (5.2): e = √((x báo − x đích)² + (y báo − y đích)²).
+g.log:xo: bang510 ; quay63 ; ! Số liệu lấy từ nhật ký xe. Sai số góc = góc quay được − góc yêu cầu. Lệch ngang sau 1 m ≈ 17,45 mm cho mỗi độ.
+g.log:ps: goto1 ; nofix ; ! Số liệu lấy từ nhật ký xe. Tổng chờ = chờ đứng yên + chờ POSE.
+g.log:dg: pausemoi ; antoan ; ! Dòng nhật ký lấy từ lượt chạy thật. Nghĩa của từng mã và cách xử lý lấy từ tài liệu phần mềm.
+n.v_sock: agvlink1
+n.v_cam: camlive27
+n.v_uart: uart4 ; enio0
+n.v_sys: namdv ; ma15
+n.v_room: phongthu
+n.e_loop: loop4 ; antoan
+n.e_odom: kq43 ; loimpu ; tichluy
+n.e_gate: bc4 ; hold
+n.e_wave: bfs ; o350
+n.e_follow: pha ; aim76
+n.e_pid: F4.9 ; pid115
+n.e_turn: turn116 ; wall
+n.e_safe: uutien ; antoan
+n.e_link: b43link
+n.e_tof: F4.14 ; nha
+n.e_bump: can4
+n.e_nofix: nofix
+n.e_buzz: bc11 ; coi5
+n.e_nvs: nvs97
+n.l_port: link2
+n.l_ping: ping3
+n.l_phien: ping3
+n.l_frame: khung ; F4.13
+n.c_one: camlive27
+n.c_stream: b41cam
+n.c_res: phangiai
+n.c_calib: banco
+n.p_pipe: tangtren ; gd1
+n.p_filter: loc1 ; loc2
+n.p_fuse: bathe ; lm20
+n.p_out: ngoailai
+n.p_send: posedung
+n.p_ext: x127
+n.p_table: xe57
+n.m_route: goto1
+n.m_scan: quet
+n.m_avoid: ne
+n.m_auto: tune
+n.m_dodge: tune2 ; b517i
+n.m_hb: hb3
+n.m_lock: quyen
+n.m_sse: sse5
+n.t_over: overlay
+n.t_verify: live3
+n.t_nosend: live
+n.w_3s: haipin ; b43pin3
+n.w_1s: haipin ; b43pin1
+n.w_motor: l298luong ; dcnhan
+n.w_enc: nv22
+n.w_mpu: conquay
+n.w_tof: can ; F4.14
+n.w_ina: ina24
+n.w_lim: can4
+n.w_buz: coi1
+n.w_bss: bss
+n.w_frame: khungmoi
+n.w_estop: khancap
+n.o_ts: api
+g.kal: ! K = P / (P + R); vị trí mới = cũ + K × (thẻ báo − cũ); P mới = (1 − K)·P; khi chạy tiếp P ← P + Q.
+g.lqr: ! ω = −K1 × lệch ngang − K2 × lệch hướng, với K làm nhỏ nhất J = Σ(xᵀQx + uᵀRu).
+g.pi: ! Câu này lấy từ nhật ký hoặc mã nguồn trên Raspberry Pi. Dòng căn cứ hiện ra sau khi chấm.
+@khoanap 42~Dịch vụ không mở cổng khi Agvflash
+@napbang 42~agv-loc nạp cấu hình, thông số hiệu chuẩn camera và bảng tọa độ thẻ
+@git15 15~Mã nguồn, dịch vụ nền Git..chương trình nền
+@phong70 70~Hoàn thiện, thử trên xe..trên web
+@v4l118 118~Thông số camera (/api/v4l2/…)..phải xác nhận
+n.l_flash: khoanap
+n.o_flash: khoanap ; enio0
+n.v_tag: napbang
+n.o_git: git15
+n.m_room: phong70
+n.t_v4l: v4l118
+n.e_nav: stop116 ; pausemoi
+n.m_wait: goto1 ; nofix
+n.p_idle: H4.4a
+n.l_recover: enio0
