@@ -1,6 +1,7 @@
 # công thức: trang, chữ viết lại
 =F2.2 9 xn = Xc / Zc, yn = Yc / Zc
 =F2.3 10 [u; v; 1] ~ K · [Xc; Yc; Zc], K = [fx 0 cx; 0 fy cy; 0 0 1]
+=F2.4 10 θh = 2·arctan(W / 2fx), θv = 2·arctan(H / 2fy)
 =F2.5 10 xd = xn(1 + k1·r² + k2·r⁴ + k3·r⁶) + 2·p1·xn·yn + p2(r² + 2xn²); yd tương tự
 =F2.7 11 λ·[u; v; 1] = K·[r1 r2 t]·[X; Y; 1] = H·[X; Y; 1]
 =F2.8 11 eRMS = √( Σ‖c − ĉ‖² / (N·M) )
@@ -1149,3 +1150,43 @@ t183: ba115 ; ! Bên nhận canh theo bit đầu của mỗi byte rồi tự đ�
 t184: F3.20
 t185: bfs ; ! Giá đều thì thứ tự mở ô của Dijkstra trùng với BFS.
 t186: 22~Xung được đếm bằng bộ đếm phần cứng ; pcnt ; ? 58,6 × 1 760 / 60 ≈ 1 720 xung/s.
+# góc nhìn phản biện (03/01/2027)
+b252: chua12 ; thieu18 ; kin67 ; ! Kiểm định t hai mẫu tính từ Bảng 5.15: vị trí t ≈ 2,7 (p ≈ 0,03), hướng t ≈ 1,6 (p ≈ 0,15). Mẫu nhỏ nên chỉ để tham khảo.
+b253: the10 ; bt10 ; xe57 ; ! Cách làm chung: dụng cụ đo nên có sai số nhỏ hơn khoảng mười lần mức cần phân biệt.
+b254: 68~Số cuối lượt trước là số đầu lượt sau ; khai100 ; sau6b
+b255: khai100 ; 68~Tọa độ thẻ và x camera theo cấu hình cùng ngày ; kin67 ; x127
+b256: bt10 ; b517a ; ! Cận dưới 95 % khi 10/10 lần đạt: 0,05^(1/10) ≈ 0,74.
+b257: kin67 ; ! Xen kẽ là cách khử ảnh hưởng trôi theo thời gian khi so hai chế độ.
+b258: 63~Quãng dừng mới đo một lượt +1 ; b517c ; id8 ; htlech ; ! Thứ tự ưu tiên là cách trả lời gợi ý, bạn có thể đổi theo ý mình.
+b259: chitieu ; b517g ; 58~Ngưỡng báo đạt của công cụ chẩn đoán..(mục 3.1)
+b260: c42 ; 57~640 × 480, MJPEG; xử lý tối đa..không phải tốc độ camera ; 120~Tần số xử lý định vị Tối đa 5..2 khung hình/giây ; posedung
+b261: phongthu ; xe57 ; sautag ; 67~dùng vị trí thẻ từ 28/12/2026
+b262: khoi275 ; dcsan ; gt300 ; F3.14 ; ? Mb = 2,75 × (0,03 × 9,81 + 0,3) × 0,033 / 2 ≈ 0,027 N·m; 0,045 / 0,027 ≈ 1,7.
+b263: dlan ; nv22 ; F3.16 ; ? 204,6 / π ≈ 65,1 mm.
+b264: d2f ; 121~fx; fy ảnh gốc 736,105;..735,427 px ; gocnhin ; ? 743,75 / 736,1 ≈ 1,010, tức lệch 1 %.
+b265: F3.21 ; 25~Thời gian tính được là giới hạn trên ; 27~Dòng trung bình khi chạy..0,35 A) ; htlech ; ? 5 / 0,35 ≈ 14,3 h; 5 / 0,5 = 10 h.
+b266: F3.14 ; 20~Gia tốc khởi động giả định a = 0,2 ; 20~Khối lượng toàn bộ xe trên khung cũ cân ; ? 0,03 × 2,45 × 9,81 ≈ 0,72 N; 2,45 × 0,2 = 0,49 N; 1,21 × 0,03257 / 2 ≈ 0,0197 N·m.
+b267: 21~Mỗi yêu cầu được kiểm tra với loại yếu hơn ; km21 ; F3.15 ; dcmatnhan ; ? 135 × 7,9 / 12 ≈ 88,9; 88,9 / 58,6 ≈ 1,52.
+b268: F3.16 ; nv22 ; dlan ; F3.13
+b269: v32 ; F4.11 ; tof63 ; 63~Quãng dừng mới đo một lượt +1 ; ? 200² / (2 × 300) ≈ 66,7 mm; (200 / 140)² ≈ 2,04.
+b270: F3.18 ; 24~dat = 200 − 200 ; tofts ; 63~Quãng dừng mới đo một lượt +1
+b271: F5.1 ; so12 ; rms62
+b272: F2.4 ; gocnhin ; d2f ; 44~Camera gắn cố định chỉ thấy thẻ
+b273: F3.22 ; 26~Module L298N (Hình 3.9) chứa hai cầu H ; 26~Dòng cho phép mỗi kênh 2 A ; dcmatnhan ; ! MOSFET dẫn như điện trở rất nhỏ nên sụt áp thường dưới 1 V; transistor lưỡng cực thì sụt gần như cố định.
+b274: 23~VL53L0X đo thời gian bay ; can ; bus400 ; ! Âm thanh đi khoảng 340 m/s: vật cách 1 m thì mất gần 6 ms đi về; ánh sáng chỉ mất vài ns.
+b275: c42 ; loc2 ; 22~Ống kính lấy nét cố định ; 8~Chỉ khảo sát camera USB icSpring ; ? Ở 1,75 m: 736 × 168,5 / 1 750 ≈ 71 px.
+b276: conquay ; w1 ; 42~MPU6050 cấp vận tốc góc quanh trục Z ; bias ; quay63
+b277: 9~Chip ESP32-D0WD-V3 được chọn ; luoi ; ! Arduino Uno: ATmega328P, 16 MHz, 2 KB SRAM. Riêng một mảng 48 × 48 ô đã cần ít nhất 2 304 byte.
+b278: petg ; 30~Chiều cao gân tăng cứng T1..7,0 mm ; khoi275 ; ! Báo cáo không có phép tính bền khung, nên trả lời thẳng là chưa làm.
+t187: thieu18 ; id8
+t188: kin67 ; ! Xen kẽ khử ảnh hưởng trôi theo thời gian.
+t189: 63~Quãng dừng mới đo một lượt +1
+t190: b517g ; chitieu
+t191: c42 ; 120~Tần số xử lý định vị Tối đa 5..2 khung hình/giây
+t192: nv22 ; dlan
+t193: v32 ; ? (2v)² / 2d = 4 · v² / 2d.
+t194: F3.22 ; ? 0,5 × 7,9 = 3,95 V.
+t195: F3.13 ; vong20
+t196: F3.22 ; l298luong
+t197: can
+t198: 22~Ống kính lấy nét cố định
