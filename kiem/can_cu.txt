@@ -1078,3 +1078,74 @@ n.e_nav: stop116 ; pausemoi
 n.m_wait: goto1 ; nofix
 n.p_idle: H4.4a
 n.l_recover: enio0
+# phương pháp kỹ thuật, lý thuyết nền (03/01/2027)
+b208: zhang ; timthe ; ippe ; lm ; F3.10 ; hold ; bfs ; pidts ; trungvi
+b209: banco ; c640 ; noi58 ; canhthe ; napbang
+b210: banco ; F2.7 ; ! Zhang (2000): H có 8 bậc tự do, tư thế bàn cờ chiếm 6, còn 2 ràng buộc cho K. Bàn cờ dời song song thì không thêm ràng buộc nào.
+b211: zhang ; c640 ; ngoai36 ; khop58 ; ! Zhang (2000): chỉ cần mẫu phẳng chụp ở ít nhất hai hướng, camera hay mẫu di chuyển đều được, không cần biết chuyển động.
+b212: F2.5 ; meo ; khumeo ; thang103 ; 121~k1; k2; k3 0,035907..; 0 ; ! Méo tiếp tuyến thường được giải thích là do thấu kính lắp không song song với mặt cảm biến.
+b213: F2.2 ; F2.3 ; F2.15 ; ? Δu = fx · L / Z = 736 × 168,5 / 1 000 ≈ 124 px.
+b214: timthe ; tat66 ; den ; ! Ngưỡng của mỗi khối lấy theo độ sáng lớn nhất và nhỏ nhất quanh khối đó, nên chịu được ánh sáng thay đổi chậm trên ảnh.
+b215: ippe ; ippe3 ; hainghiem ; F4.1 ; nhieuthe ; ! Collins và Bartoli (2014): lời giải kín cho mẫu phẳng, luôn trả hai tư thế kèm sai số chiếu lại.
+b216: lm ; lm20 ; F2.20 ; F2.19 ; ! Mỗi bước giải (JᵀJ + λI)·δ = Jᵀr: λ nhỏ thì giống Gauss – Newton, λ lớn thì giống đi theo hướng dốc xuống.
+b217: bathe ; ? Trung bình (100 + 104 + 400) / 3 ≈ 201; trung vị là số đứng giữa: 104.
+b218: 42~Hai encoder được đếm bằng PCNT ; nv22 ; F3.5 ; ? 1 760 / 4 = 440 chu kỳ mỗi vòng; 0,11628 mm là trung bình của kL và kR.
+b219: conquay ; F3.17 ; bias ; F4.2 ; ! Con quay MEMS đo lực Coriolis trên khối rung. Trôi: 0,1 °/s × 60 s = 6°.
+b220: 38~Các giá trị chưa đối chiếu bằng phép thử UMBmark ; 37~Sai số hệ thống của odometry xe vi sai ; quay10 ; s800 ; ! Borenstein và Feng: hình vuông 4 × 4 m, chạy cả hai chiều kim đồng hồ, quay tại chỗ 90° ở mỗi góc.
+b221: F4.2 ; htkal ; ? 40 × (1 − 0,5) = 20; 20 × 0,5 = 10 mm. ; ! Kalman tính K = P / (P + R): P là độ ngờ của odometry, R là độ ngờ của phép đo.
+b222: 47~Khi hợp lệ, ESP32 xóa vật cản cũ ; bfs ; o87 ; ne
+b223: F3.4 ; 48~Vận tốc tịnh tiến v và vận tốc góc ω được đổi ; 18~Trong chương trình, tốc độ đặt của mỗi bánh ; ? 0,4 × 168,6 / 2 ≈ 33,7 nên vL ≈ 106,3, vR ≈ 173,7 mm/s.
+b224: 49~Tích phân và đầu ra kẹp trong ; 115~Giới hạn tích phân sau nhân Ki..±100 % ; ! Windup: đầu ra đã bão hòa mà tích phân vẫn cộng, nên khi sai lệch đổi dấu phải mất thời gian mới xả hết.
+b225: pid16 ; simc272 ; 50~Vì vậy giữ 0,5 / 0,8 ; ! SIMC: Kp = T / [K(τc + θ)], Ti = min(T; 4(τc + θ)), Ki = Kp / Ti. Chọn τc = θ: 0,224 / (3,30 × 0,14) ≈ 0,48 và 0,48 / 0,224 ≈ 2,16, trùng một bộ trong Bảng 4.2.
+b226: F3.22 ; 26~Module L298N (Hình 3.9) chứa hai cầu H ; l298luong ; ? 0,5 × (11,1 − 3,2) = 3,95 V. ; ! Đóng hai khóa cùng một nhánh là chập nguồn, nên mạch điều khiển phải cấm trạng thái này.
+b227: 23~VL53L0X đo thời gian bay ; trungvi ; F4.14 ; can ; ! t = 2d / c = 2 × 1 / (3 × 10⁸) ≈ 6,7 ns.
+b228: trungvi ; F3.18 ; F4.14 ; ? (500 + 20 + 498) / 3 ≈ 339 mm; xếp 20, 498, 500 thì số giữa là 498.
+b229: F4.13 ; khung ; cs119 ; ! XOR không phụ thuộc thứ tự: a ⊕ b = b ⊕ a. Lật cùng một bit ở hai byte thì kết quả như cũ.
+b230: F3.25 ; roi ; can ; b10
+b231: F3.19 ; ina24 ; 24~Kênh dòng và công suất chưa hiệu chuẩn ; ? 3 A × 0,1 Ω = 0,3 V; 0,32 V / 0,1 Ω = 3,2 A.
+b232: giathiet ; pha ; ! Không trượt ngang: ẋ·sin θ − ẏ·cos θ = 0.
+b233: F3.2 ; F3.3 ; thangquay ; ! R = v / ω = B(vR + vL) / [2(vR − vL)]. 140 / 0,5 = 280 mm.
+b234: tichluy ; F3.10 ; ? 1 000 × sin 1° ≈ 17,5 mm.
+b235: F2.7 ; timthe ; F2.16 ; ! H có 9 số, nhân cả H với một hằng số không đổi kết quả nên còn 8 ẩn. Mỗi cặp điểm cho 2 phương trình.
+b236: zhang ; c640 ; ngoai36 ; 36~Bộ tham số cập nhật ngày 20/12/2026 trên khung mới
+b237: 31~Góc nghiêng ngang (roll) −0,45°..−1,1° ; rollyaw ; chitieu ; ? 1 500 × sin 1° ≈ 26 mm.
+b238: pidnguon ; F4.9 ; F4.7 ; F4.2
+b239: pidtc ; F4.10 ; b517d ; 69~Vọt lố < 15 %..Đạt ; sixl
+b240: nhip20 ; pid16 ; htlech ; ? 0,224 / 0,02 ≈ 11. ; ! Ở 140 mm/s, mỗi chu kỳ 20 ms bánh đi 2,8 mm, khoảng 24 xung; lệch 1 xung là khoảng 4 %.
+b241: thieu18 ; id8
+b242: so12 ; rms62 ; ! RMS² = trung bình² + phương sai: 39,2² − 36,2² ≈ 226, độ lệch chuẩn khoảng 15 mm.
+b243: thieu18 ; kin67 ; ! Độ chính xác đo khoảng cách từ trung bình tới giá trị thật; độ lặp lại đo độ phân tán quanh trung bình.
+b244: bus400 ; i2c117 ; i2c ; ! Đầu ra cực máng hở: nhiều chip chung dây không bao giờ đẩy ngược nhau gây chập.
+b245: ba115 ; khung ; bus400 ; ! Mỗi byte UART gồm 1 bit đầu, 8 bit dữ liệu, 1 bit cuối: 120 × 10 / 115 200 ≈ 10,4 ms.
+b246: F3.24 ; 27~ESP32 GPIO36 đọc qua cầu chia ; ? 4,2 × 22 / 42 = 2,2 V; dòng 4,2 / 42 000 = 0,1 mA. ; ! ADC của ESP32 có 12 bit, tức 4 096 mức; chân vào không được vượt điện áp nuôi 3,3 V.
+b247: haitang ; lm2596 ; ? (5 − 3,3) × 0,3 = 0,51 W. ; ! Nguồn xung trữ năng lượng trong cuộn cảm rồi xả ra tải, khóa hoặc đóng hẳn hoặc mở hẳn nên ít tổn hao.
+b248: F3.20 ; 27~Cấu hình 3S2P, 6 cell..185 Wh ; ? 3 × 3,7 = 11,1 V; 2 × 2,5 = 5 Ah; 11,1 × 5 = 55,5 Wh.
+b249: bfs ; luoi ; ! Mọi bước cùng giá thì Dijkstra cho đúng kết quả của BFS. A* vẫn ra đường tốt nhất nếu ước lượng không vượt quá chi phí thật.
+b250: 22~Xung được đếm bằng bộ đếm phần cứng ; pcnt ; odo20 ; ? 58,6 vòng/phút × 1 760 / 60 ≈ 1 720 xung/s. ; ! Mỗi ngắt phải cất và khôi phục trạng thái, nhiều ngắt thì việc khác bị trễ.
+b251: namdv ; esp20 ; pi200 ; odo20 ; ! Linux chia lượt cho các tiến trình theo mức ưu tiên, không hứa thời hạn cứng như hệ thời gian thực.
+t161: zhang ; banco
+t162: zhang ; c640 ; ngoai36
+t163: banco ; ! Zhang (2000): mặt mẫu song song cho cùng ràng buộc lên K nên là trường hợp suy biến.
+t164: ippe ; ippe3 ; hainghiem
+t165: lm20 ; lm
+t166: 37~Sai số hệ thống của odometry xe vi sai ; 38~Các giá trị chưa đối chiếu bằng phép thử UMBmark
+t167: htkal ; ippe ; bfs
+t168: pid16
+t169: trungvi ; ? (498 + 20 + 500) / 3 ≈ 339 mm.
+t170: 23~VL53L0X đo thời gian bay
+t171: F4.13 ; ! a ⊕ b = b ⊕ a.
+t172: 42~Hai encoder được đếm bằng PCNT ; ? 440 × 4 = 1 760.
+t173: F4.2 ; ? 40 × 0,5 × 0,5 = 10 mm.
+t174: 26~Module L298N (Hình 3.9) chứa hai cầu H ; ! Hai cặp khóa chéo cho hai chiều dòng ngược nhau.
+t175: giathiet ; thangquay
+t176: F3.2 ; F3.3 ; ? R = v / ω = 280 mm.
+t177: ngoai36 ; c640
+t178: F2.7 ; ! 8 ẩn / 2 phương trình mỗi cặp = 4 cặp, không có ba điểm thẳng hàng.
+t179: pidnguon ; ! Vòng kín phải có phép đo đưa ngược về để sửa lệnh.
+t180: thieu18
+t181: thieu18 ; ! Độ lặp lại nói về độ phân tán, độ chính xác nói về khoảng cách tới giá trị thật.
+t182: bus400 ; i2c117
+t183: ba115 ; ! Bên nhận canh theo bit đầu của mỗi byte rồi tự đếm thời gian từng bit.
+t184: F3.20
+t185: bfs ; ! Giá đều thì thứ tự mở ô của Dijkstra trùng với BFS.
+t186: 22~Xung được đếm bằng bộ đếm phần cứng ; pcnt ; ? 58,6 × 1 760 / 60 ≈ 1 720 xung/s.
